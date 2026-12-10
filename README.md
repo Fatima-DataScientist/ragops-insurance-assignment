@@ -1,3 +1,6 @@
+# Name: Fatima tu Zahra & Aiman Asif
+# Roll no: BSDSF23M020 & BSDSF22M035
+
 # Insurance RAGOps — scalable retrieval augmented generation
 
 Existing project extended with cluster routing, observability and experiment tooling. All original policy documents, cleaned pages, chunk files and measured results are retained. This package does not contain the original .env, virtual environment or Docker volumes.
