@@ -1,0 +1,216 @@
+﻿[
+    {
+        "discoveredLabels":  {
+                                 "__address__":  "cadvisor:8080",
+                                 "__metrics_path__":  "/metrics",
+                                 "__scheme__":  "http",
+                                 "__scrape_interval__":  "15s",
+                                 "__scrape_timeout__":  "10s",
+                                 "job":  "cadvisor"
+                             },
+        "labels":  {
+                       "instance":  "cadvisor:8080",
+                       "job":  "cadvisor"
+                   },
+        "scrapePool":  "cadvisor",
+        "scrapeUrl":  "http://cadvisor:8080/metrics",
+        "globalUrl":  "http://cadvisor:8080/metrics",
+        "lastError":  "",
+        "lastScrape":  "2026-12-10T11:50:49.736287261Z",
+        "lastScrapeDuration":  0.052367218,
+        "health":  "up",
+        "scrapeInterval":  "15s",
+        "scrapeTimeout":  "10s"
+    },
+    {
+        "discoveredLabels":  {
+                                 "__address__":  "172.18.0.7:8001",
+                                 "__meta_dns_name":  "embedding",
+                                 "__metrics_path__":  "/metrics",
+                                 "__scheme__":  "http",
+                                 "__scrape_interval__":  "15s",
+                                 "__scrape_timeout__":  "10s",
+                                 "job":  "embedding"
+                             },
+        "labels":  {
+                       "instance":  "172.18.0.7:8001",
+                       "job":  "embedding"
+                   },
+        "scrapePool":  "embedding",
+        "scrapeUrl":  "http://172.18.0.7:8001/metrics",
+        "globalUrl":  "http://172.18.0.7:8001/metrics",
+        "lastError":  "",
+        "lastScrape":  "2026-12-10T11:50:55.26290384Z",
+        "lastScrapeDuration":  0.0310499,
+        "health":  "up",
+        "scrapeInterval":  "15s",
+        "scrapeTimeout":  "10s"
+    },
+    {
+        "discoveredLabels":  {
+                                 "__address__":  "172.18.0.16:8000",
+                                 "__meta_dns_name":  "gateway",
+                                 "__metrics_path__":  "/metrics",
+                                 "__scheme__":  "http",
+                                 "__scrape_interval__":  "15s",
+                                 "__scrape_timeout__":  "10s",
+                                 "job":  "gateway"
+                             },
+        "labels":  {
+                       "instance":  "172.18.0.16:8000",
+                       "job":  "gateway"
+                   },
+        "scrapePool":  "gateway",
+        "scrapeUrl":  "http://172.18.0.16:8000/metrics",
+        "globalUrl":  "http://172.18.0.16:8000/metrics",
+        "lastError":  "",
+        "lastScrape":  "2026-12-10T11:50:57.879881705Z",
+        "lastScrapeDuration":  0.0098526,
+        "health":  "up",
+        "scrapeInterval":  "15s",
+        "scrapeTimeout":  "10s"
+    },
+    {
+        "discoveredLabels":  {
+                                 "__address__":  "172.18.0.8:8003",
+                                 "__meta_dns_name":  "generation",
+                                 "__metrics_path__":  "/metrics",
+                                 "__scheme__":  "http",
+                                 "__scrape_interval__":  "15s",
+                                 "__scrape_timeout__":  "10s",
+                                 "job":  "generation"
+                             },
+        "labels":  {
+                       "instance":  "172.18.0.8:8003",
+                       "job":  "generation"
+                   },
+        "scrapePool":  "generation",
+        "scrapeUrl":  "http://172.18.0.8:8003/metrics",
+        "globalUrl":  "http://172.18.0.8:8003/metrics",
+        "lastError":  "",
+        "lastScrape":  "2026-12-10T11:50:55.062177435Z",
+        "lastScrapeDuration":  0.0133158,
+        "health":  "up",
+        "scrapeInterval":  "15s",
+        "scrapeTimeout":  "10s"
+    },
+    {
+        "discoveredLabels":  {
+                                 "__address__":  "pushgateway:9091",
+                                 "__metrics_path__":  "/metrics",
+                                 "__scheme__":  "http",
+                                 "__scrape_interval__":  "15s",
+                                 "__scrape_timeout__":  "10s",
+                                 "job":  "ingestion"
+                             },
+        "labels":  {
+                       "instance":  "pushgateway:9091",
+                       "job":  "ingestion"
+                   },
+        "scrapePool":  "ingestion",
+        "scrapeUrl":  "http://pushgateway:9091/metrics",
+        "globalUrl":  "http://pushgateway:9091/metrics",
+        "lastError":  "",
+        "lastScrape":  "2026-12-10T11:50:45.662901708Z",
+        "lastScrapeDuration":  0.012819905,
+        "health":  "up",
+        "scrapeInterval":  "15s",
+        "scrapeTimeout":  "10s"
+    },
+    {
+        "discoveredLabels":  {
+                                 "__address__":  "172.18.0.12:6333",
+                                 "__meta_dns_name":  "qdrant-node-1",
+                                 "__metrics_path__":  "/metrics",
+                                 "__scheme__":  "http",
+                                 "__scrape_interval__":  "15s",
+                                 "__scrape_timeout__":  "10s",
+                                 "job":  "qdrant-node-1"
+                             },
+        "labels":  {
+                       "instance":  "172.18.0.12:6333",
+                       "job":  "qdrant-node-1"
+                   },
+        "scrapePool":  "qdrant-node-1",
+        "scrapeUrl":  "http://172.18.0.12:6333/metrics",
+        "globalUrl":  "http://172.18.0.12:6333/metrics",
+        "lastError":  "",
+        "lastScrape":  "2026-12-10T11:50:46.697509877Z",
+        "lastScrapeDuration":  0.164575659,
+        "health":  "up",
+        "scrapeInterval":  "15s",
+        "scrapeTimeout":  "10s"
+    },
+    {
+        "discoveredLabels":  {
+                                 "__address__":  "172.18.0.14:6333",
+                                 "__meta_dns_name":  "qdrant-node-2",
+                                 "__metrics_path__":  "/metrics",
+                                 "__scheme__":  "http",
+                                 "__scrape_interval__":  "15s",
+                                 "__scrape_timeout__":  "10s",
+                                 "job":  "qdrant-node-2"
+                             },
+        "labels":  {
+                       "instance":  "172.18.0.14:6333",
+                       "job":  "qdrant-node-2"
+                   },
+        "scrapePool":  "qdrant-node-2",
+        "scrapeUrl":  "http://172.18.0.14:6333/metrics",
+        "globalUrl":  "http://172.18.0.14:6333/metrics",
+        "lastError":  "",
+        "lastScrape":  "2026-12-10T11:50:47.818403777Z",
+        "lastScrapeDuration":  0.006244902,
+        "health":  "up",
+        "scrapeInterval":  "15s",
+        "scrapeTimeout":  "10s"
+    },
+    {
+        "discoveredLabels":  {
+                                 "__address__":  "172.18.0.13:6333",
+                                 "__meta_dns_name":  "qdrant-node-3",
+                                 "__metrics_path__":  "/metrics",
+                                 "__scheme__":  "http",
+                                 "__scrape_interval__":  "15s",
+                                 "__scrape_timeout__":  "10s",
+                                 "job":  "qdrant-node-3"
+                             },
+        "labels":  {
+                       "instance":  "172.18.0.13:6333",
+                       "job":  "qdrant-node-3"
+                   },
+        "scrapePool":  "qdrant-node-3",
+        "scrapeUrl":  "http://172.18.0.13:6333/metrics",
+        "globalUrl":  "http://172.18.0.13:6333/metrics",
+        "lastError":  "",
+        "lastScrape":  "2026-12-10T11:50:44.273735013Z",
+        "lastScrapeDuration":  0.116245941,
+        "health":  "up",
+        "scrapeInterval":  "15s",
+        "scrapeTimeout":  "10s"
+    },
+    {
+        "discoveredLabels":  {
+                                 "__address__":  "172.18.0.15:8002",
+                                 "__meta_dns_name":  "retrieval",
+                                 "__metrics_path__":  "/metrics",
+                                 "__scheme__":  "http",
+                                 "__scrape_interval__":  "15s",
+                                 "__scrape_timeout__":  "10s",
+                                 "job":  "retrieval"
+                             },
+        "labels":  {
+                       "instance":  "172.18.0.15:8002",
+                       "job":  "retrieval"
+                   },
+        "scrapePool":  "retrieval",
+        "scrapeUrl":  "http://172.18.0.15:8002/metrics",
+        "globalUrl":  "http://172.18.0.15:8002/metrics",
+        "lastError":  "",
+        "lastScrape":  "2026-12-10T11:50:45.180245736Z",
+        "lastScrapeDuration":  0.004325102,
+        "health":  "up",
+        "scrapeInterval":  "15s",
+        "scrapeTimeout":  "10s"
+    }
+]

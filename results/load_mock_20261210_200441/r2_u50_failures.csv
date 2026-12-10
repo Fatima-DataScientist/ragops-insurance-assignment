@@ -1,0 +1,4 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+POST,/query,CatchResponseError('HTTP 503'),65,2026-12-10T15:17:50Z,2026-12-10T15:18:01Z
+POST,/query,CatchResponseError('HTTP 502'),19,2026-12-10T15:17:53Z,2026-12-10T15:17:53Z
+POST,/query,CatchResponseError('HTTP 0'),8,2026-12-10T15:18:01Z,2026-12-10T15:18:03Z

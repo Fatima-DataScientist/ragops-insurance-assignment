@@ -1,0 +1,407 @@
+[
+  {
+    "test_passed": true,
+    "expected_abstained": false,
+    "request_id": "f14d3c17-bac3-4ad6-8433-c7632e164827",
+    "question": "What risks are covered under the motor insurance policy?",
+    "answer": "The policy covers loss or damage to the motor car and its accessories caused by accidental external means, fire, explosion, self‑ignition, lightning, frost, burglary, theft, malicious acts, riot, strike, flood, hail, wind, hurricane, cyclone, tornado, typhoon, earthquake, volcanic eruption or other convulsions of nature, and while the vehicle is in transit by air, road, rail, inland waterway, lift or elevator [S4]. It also covers third‑party liability for death or bodily injury to any person (except when arising from employment of the insured) and damage to property not belonging to the insured [S4]. The insurer will pay reasonable protection and removal costs up to Rs. 500 per accident [S4], and will cover repair costs up to Rs. 500 if the estimated cost does not exceed that amount [S4]. Additionally, the policy indemnifies drivers who are driving on the insured’s order or with permission, subject to the conditions in the policy, and indemnifies the insured when personally driving a private motor car not belonging to them and not hired under a hire‑purchase agreement [S4].",
+    "abstained": false,
+    "sources": [
+      {
+        "source_id": "S4",
+        "chunk_id": "68de9024-fd0b-5f61-be94-3b987b80afd6",
+        "document_id": "3b9719692ad6295ce6b69f67fcb2b63057975bb354e5508c28015323e751f660",
+        "document_name": "motor_insurance.pdf",
+        "page_number": 1,
+        "section": "UBL INSURERS",
+        "score": 0.6964
+      }
+    ],
+    "model": "openai/gpt-oss-20b",
+    "retrieval": {
+      "collection": "insurance_512_10",
+      "top_k": 5,
+      "retrieved_count": 5,
+      "metadata_filter_applied": true,
+      "selected_documents": [
+        "motor_insurance.pdf"
+      ]
+    },
+    "usage": {
+      "input_tokens": 3229,
+      "output_tokens": 2078,
+      "total_tokens": 5307
+    },
+    "estimated_cost_usd": 0.00129701,
+    "timings": {
+      "embedding_seconds": 1.1462,
+      "qdrant_seconds": 0.0961,
+      "retrieval_service_seconds": 1.3002,
+      "llm_seconds": 3.1405,
+      "generation_service_seconds": 3.1871,
+      "end_to_end_seconds": 4.4905
+    },
+    "instances": {
+      "gateway": "c42951e394fa",
+      "retrieval": "15146f177a06",
+      "generation": "7cdf8dc7379b"
+    },
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "chunk_id": "63d70028-bad5-5397-97d8-d2427869750f",
+        "score": 0.7205,
+        "document_id": "3b9719692ad6295ce6b69f67fcb2b63057975bb354e5508c28015323e751f660",
+        "document_name": "motor_insurance.pdf",
+        "page_number": 3,
+        "section": "UBL INSURERS",
+        "text": "UBL INSURERS\n\nLIMITED\n\nMOTOR INSURANCE (PRIVATE CAR)\n\nLIMITATIONS AS TO USE\n\nUse only for social domestic and pleasure purposes and for insured’s business. The Policy does not cover use for hire or reward or for organized\nracing pace-making reliability trial speed testing the carriage of goods (other than samples) in connection with any trade or business or use for\nany purpose in connection with the Motor Trade.\n\nDRIVER: ANY OF THE FOLLOWING\n\n(a) THE INSURED MAY ALSO DRIVE A PRIVATE MOTOR CAR NOT BELONGING TO HIM/HER & NOT HIRED TO HIM/HER UNDER A HIRE\nPURCHASE AGREEMENT.\n(b) ANY OTHER PERSON WHO IS DRIVING ON THE INSURED’S ORDER WITH HIS/HER PERMISSION.\n\nProvided that the person driving holds a licence to drive the Motor Car or has held and is not disqualified for holding or obtaining such a licence.\n\nIMPORTANT NOTICE - |\n\nTHE INSURED IS NOT INDEMNIFIED IF THE VEHICLE IS USED OR DRIVEN OTHERWISE THAN IN ACCORDANCE WITH THIS SCHEDULE\nANY PAYMENT MADE BY THE COMPANY BY REASON OF WIDER TERMS APPEARING IN THE CERTIFICATE INORDER TO COMPLY WITH\nTHE MOTOR VEHICLES ACT, 1939, IS RECOVERABLE FROM THE INSURED. SEE THE CLAUSE HEADED “AVOIDANCE OF CERTAIN TERMS\nAND RIGHT OF RECOVERY.”\n\nIMPORTANT NOTICE - Il\n\nThe Company shall not be liable for any loss and/or damage in respect of the following unless specifically declared for insurance and an\nadditional premium paid.\n\nTelevision\n\nRadio\n\nTape Recorder\n\nRecord Changer\n\nAir Conditioner\n\nAny other item, which is not supplied as standard accessory by manufacturers.\n\nOA hon =\n\nTRANSFER OF INTEREST\n\nThis Policy is not transferable to any other person(s) unless the Company's written consent has been obtained.\n\nIf the Motor Vehicle is disposed off, you must return the Certificate of insurance at once. Failure to do so is a punishable offence under the Motor\nVehicles Act, 1939.\n\nIf the Certificate has been lost, immediate notice must be given to the Company which will advise you what to do.\n\nMARKET VALUE CLAUSE a:\n\nIt is hereby understood and agreed notwithstanding anything to the contrary contained in this policy that in the event of loss or damage to the\nvehicle and/or its accessories for which the company shall be liable necessitating the supply of a part, the liability of the company in respect of\nany such part shall be limited to:\n(i) _ the price quoted in the latest catalogue or price list issued by the Manufacturer or his Agents for the country in which the vehicle is held\nfor repair or\n(ii) if no such catalogue or Price list exists the price list obtaining at the manufacturer",
+        "extraction_method": "ocr"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "32fcb19f-5e73-5068-a44e-e676e2848ada",
+        "score": 0.7196,
+        "document_id": "3b9719692ad6295ce6b69f67fcb2b63057975bb354e5508c28015323e751f660",
+        "document_name": "motor_insurance.pdf",
+        "page_number": 2,
+        "section": ": U",
+        "text": "exceed the Insured’s estimate of the value of the Motor Car (including accessories thereon) as\nspecified in the Schedule or the value of the Motor Car (including accessories thereon) at thetinae of the loss or damage whichever is the less.\n\n4. The Insured shall take all reasonable steps to safeguard the Motor Car from loss or damage and to maintain it in efficient condition and the\nCompany shall have at all times free and full access to examine the Motor Car or any part thereof or any driver or employee of the Insured. In the\nevent of any accident or breakdown the Motor Car shall not be left unattended without proper ‘precautions being taken to prevent further\ndamage or loss and if the Motor Car be driven before the necessary repairs are effected ‘gk sacaa aa 8 of the damage or any further damage to\nthe Motor Car shall be entirely at the Insured’s own risk.\n\n’\na\n\n5. The Company may cancel this Policy by sending seven day's notice by registered letter to the insured at his last known address and in such\nevent will return to the Insured the premium paid less the pro rata portion thereof for the period the Policy has been in force or the Policy may be\ncancelled at any time by the insured on seven day's notice and (provided no claim has arisen during the then current period of insurance) the\ninsured shall be entitled to a return of premium less premium at the Company's short period rates for the period the Policy has been in force.\n\n6. _ if at the time any claim arises under this Policy there is any other existing insurance covering the same loss damage or liability the Company\nshall not be liable to pay or contribute more than its rateable proportion of any loss damage compensation costs or expenses. Provided always\nthat nothing in this condition shall impose on the Company any liability from which but for this conditions it would have been relieved under\nprovision (a) of Section Il-3 of this Policy.\n\n: U\n7. If any difference arises as to the amount to be paid under this Policy (Liability being otherwise admitted) such difference shail be referred to\nthe decision of an Arbitrator to be appointed in writing by the parties in difference or if they cannot agree upon a single Arbitrator to the decision\nof two Arbitrators one to be appointed in writing by each of the parties within one calendar.month‘ after having been required in writing so to do\nby either of the parties or in case the Arbitrators do not agree of an of an Umpire",
+        "extraction_method": "ocr"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "5606faa6-09f0-549f-8940-5ca5ffcb74fd",
+        "score": 0.7046,
+        "document_id": "3b9719692ad6295ce6b69f67fcb2b63057975bb354e5508c28015323e751f660",
+        "document_name": "motor_insurance.pdf",
+        "page_number": 2,
+        "section": "Unknown",
+        "text": "The Company shall not be liable under this Policy in respect of\n(1) any accident loss damage and / or liability caused sustained or incurred outside the Geographical Area\n(2) any claim arising out of any contractual liability\n(3) any accident loss damage and / or liability caused sustained or incurred whilst any Motor Car in respect\nof or in connection with which Insurance is granted under this Policy is\n(a) being used otherwise than-in accordance with the Limitations as to Use or\n(b) being driven by any person other than a driver.\n(4) (a) any accidental loss‘or damage to any property whatsoever or any loss or expense whatsoever resulting or arising\ntherefrom or any consequential loss.\n(b) any liability of whatsoever nature\ndirectly or indirectly caused by or contributed to by or. arising from ionising radiations or contamination by radio-activity from any\nnuclear fuel or from any nuclear waste from the combustion of nuclear fuel. For the purposes of this exception combustion shall\ninclude any self-sustaining process of nuclear fission.\n(5) any accidental loss damage or liability directly or indirectly caused by or contributed to by or arising from nuclear weapons material.\n(6) any accidental loss damage and/or liability caused sustained or incurred after any variation in termination of the Insured’s interest\nin the Motor Car.\n\nThe company shall not be liable in respect of any accident loss damage and/or liability directly or indirectly proximately or remotely\noccasioned by contributed to by or traceable to or arising out of or in connection with war invasion the act of foreign enemies hostilities or\nwarlike operations (whether before or after declaration of war) civil war, mutiny, civil commotion assuming the proportions of or amounting to a\npopular rising military rising rebellion revolution insurrection miiitary or usurped power or any act of any person acting on behalf of or in\nconnection with any organisation with activities directed towards the overthrow by force of the Government de jure or de facto or to the\ninfluencing of it by terrorism or violence or by any direct or indirect consequences of any of the said occurrences and except under Section Il-1 (a)\nof this Policy whilst the Insured or any person driving with the general knowledge and consent of the Insured is under the influence of intoxicating\nliquor or drugs and in the event of any claim hereunder the insured shall prove that the accident loss damage and/or liability arose independently\nof and was connected with or occasioned by or contributed to by or traceable to any of the said occurrence of any consequence thereof and in.",
+        "extraction_method": "ocr"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "68de9024-fd0b-5f61-be94-3b987b80afd6",
+        "score": 0.6964,
+        "document_id": "3b9719692ad6295ce6b69f67fcb2b63057975bb354e5508c28015323e751f660",
+        "document_name": "motor_insurance.pdf",
+        "page_number": 1,
+        "section": "UBL INSURERS",
+        "text": "UBL INSURERS\n\n| TED\n\nHead Office:\n126-C, Jami Commercial, Street No. 14, Phase-Vil, DHA, Karachi, Pakistan.\nUAN: 111-845-111 Fax: (92-21) 35314504\nwww.ublinsurers.com, uilcomplain@ublinsurers.com\n\nPrivate Car Policy\n\nWhereas the insured by a proposal and declaration dated as stated in the schedule which shall be the basis of this contract and is deemed to be incorporated herein\nhas applied to the Company for the insurance hereinafter contained and has paid or agreed to pay the premiun as consideration for such insurance in respect of\naccident loss or damage occurring during the Period of Insurance.\n\nNow this Policy Witnesseth:\nThat subject to the Terms Exceptions and Conditions contained herein or endorsed or otherwise expressed hereon\n\nSECTION 1 - LOSS OR DAMAGE\n\n4. The Company will indemnify the insured against loss of or damage to the Motor Car and / or its accessories whilst thereon by\n(a) accidental external means\n(b) fire external explosion self-ignition or lightning or frost\n(c) burglary, house-breaking or theft\n(d) malicious act\n(e) riot, strike\n(f) flood, hail, wind, hurricane, cyclone, tornado, or typhoon\n(g) earthquake volcanic eruption or other convulsion of nature and\n(h) whilst in transit by air, road rail inland waterway, lift or elevator.\n\n2. The company shall not be liable to make any payment in respect of (a) consequential loss depreciation wear and tear mechanical or electrical break downs\nfailures or breakage (b) damage to tyres and battery unless the Motor Car is damaged at the same time, in such cases the liability of the company is limited to 50\nper cent of the cost of the replacement and (c) loss arising from theft or criminal misappropriations or criminal breach of trust by Insured’s Driver or a Known person.\n\n3. Inthe event of the Motor Car being disabled by reason of loss or damage covered under this policy the company will bear the reasonable cost of protection and\nremoval to the nearest repairers and of redelivery to the insured but not exceeding in all Rs. 500 in respect of any one accident.\n\n4. The insured may authorise the repair of the Motor Car necessitated by damage for which the company may be liable under this policy provided that:-\n(a) _ the",
+        "extraction_method": "ocr"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "9ba25c4a-3f13-5acf-bf2d-7b5d8e991f3c",
+        "score": 0.6921,
+        "document_id": "3b9719692ad6295ce6b69f67fcb2b63057975bb354e5508c28015323e751f660",
+        "document_name": "motor_insurance.pdf",
+        "page_number": 1,
+        "section": "UBL INSURERS",
+        "text": "but not exceeding in all Rs. 500 in respect of any one accident.\n\n4. The insured may authorise the repair of the Motor Car necessitated by damage for which the company may be liable under this policy provided that:-\n(a) _ the estimated cost of such repair does not exceed Rs. 500\n(b) the company is furnished forthwith with a detailed estimate of the cost and\n(c) the insured shall give the company every assistance to see that such repair is necessary and the charge reasonable.\n\nSECTION Ii - LIABILITY TO THIRD PARTIES\n\n1. | The Company will indemnify the Insured in the event of accident caused by or arising out of the usé of the Motor Car against all sums incliding claimant's cost\n\nand expenses which the Insured shall become legally liable to pay in respect of:\n(a) death of or bodily injury to any person but except so far as is necessary to meet the requirements of Section 95 of the Motor Vehicles Act, 1939, the\nCompany shail not be liable where such death or injury arises out of and in the course of the employment of such person by the Insured.\n(b) damage to property other than property belonging to the Insured or held in trust by or in the custody or control of the Insured.”\n\n.\n“\n\n2. The Company will pay all costs and expenses incurred with its written consent.\n\n3. In terms of and subject to the limitation of the indemnity which is granted by this section to the Insured the compen will indemnify any Driver who is driving the\nMotor Car on the insured’s order or with his permission provided that such Driver:\n\n(a) _ is not entitled to indemnity under any other Policy. ;\n(b) shall as though he were the insured observe, fulfil and be subject to the terms exceptions and Condkiong; of ng Policy in so far as they can apply.\n\n4. In terms of and subject to the limitations of the indemnity which is granted by this Section in connection with the + Car the Company will indemnify the\nInsured whilst personally driving a private Motor Car (but not a Motor Cycle) not belonging to him and not hited to him under a hire purchase agreement.\n\n5. Inthe event of the death of any person entitled to indemnity under this policy the Company will in respect of the liability incurred by such person indemnify his\npersonal representatives in the terms of and subject to the limitations of this policy provided that",
+        "extraction_method": "ocr"
+      }
+    ]
+  },
+  {
+    "test_passed": true,
+    "expected_abstained": false,
+    "request_id": "d2e08c0c-a92b-493e-9936-58e0eccff750",
+    "question": "What are the exclusions of motor insurance?",
+    "answer": "The policy excludes coverage for the following:\n- Use of the vehicle for hire, reward, organized racing, pace‑making, reliability trials, speed testing, carriage of goods (other than samples) in connection with trade or business, or any purpose related to the motor trade [S1].\n- Loss or damage to non‑standard accessories such as television, radio, tape recorder, record changer, air‑conditioner, or any other item not supplied as a standard accessory by the manufacturer [S1].\n- Loss or damage occurring outside the geographical area covered by the policy, or arising from contractual liability, or from use not in accordance with the limitations on use, or from being driven by a person who is not an authorised driver [S3].\n- Loss or damage caused by ionising radiation, nuclear fuel or waste, or by nuclear weapons material, or by war, invasion, hostilities, civil war, mutiny, civil commotion, terrorism, or any related acts, unless the insured can prove the incident was independent of such events [S3].\n- Loss or damage sustained after any variation in or termination of the insured’s interest in the motor car [S3].\n- Loss or damage caused while the insured or any driver is under the influence of intoxicating liquor or drugs, unless the insured can prove the incident was independent of intoxication [S3].\n- Consequential loss, depreciation, wear and tear, mechanical or electrical breakdowns, failures or breakage, damage to tyres and battery unless the vehicle is damaged at the same time, and loss arising from theft or criminal misappropriation or breach of trust by the insured’s driver or a known person [S4, S5].\n- The company will not be liable for any loss or damage to the listed non‑standard items unless specifically declared for insurance with an additional premium [S1].",
+    "abstained": false,
+    "sources": [
+      {
+        "source_id": "S1",
+        "chunk_id": "63d70028-bad5-5397-97d8-d2427869750f",
+        "document_id": "3b9719692ad6295ce6b69f67fcb2b63057975bb354e5508c28015323e751f660",
+        "document_name": "motor_insurance.pdf",
+        "page_number": 3,
+        "section": "UBL INSURERS",
+        "score": 0.755
+      },
+      {
+        "source_id": "S3",
+        "chunk_id": "5606faa6-09f0-549f-8940-5ca5ffcb74fd",
+        "document_id": "3b9719692ad6295ce6b69f67fcb2b63057975bb354e5508c28015323e751f660",
+        "document_name": "motor_insurance.pdf",
+        "page_number": 2,
+        "section": "Unknown",
+        "score": 0.6999
+      }
+    ],
+    "model": "openai/gpt-oss-20b",
+    "retrieval": {
+      "collection": "insurance_512_10",
+      "top_k": 5,
+      "retrieved_count": 5,
+      "metadata_filter_applied": true,
+      "selected_documents": [
+        "motor_insurance.pdf"
+      ]
+    },
+    "usage": {
+      "input_tokens": 3227,
+      "output_tokens": 1714,
+      "total_tokens": 4941
+    },
+    "estimated_cost_usd": 0.00116563,
+    "timings": {
+      "embedding_seconds": 0.9104,
+      "qdrant_seconds": 0.0275,
+      "retrieval_service_seconds": 0.9844,
+      "llm_seconds": 10.8287,
+      "generation_service_seconds": 10.8545,
+      "end_to_end_seconds": 11.8462
+    },
+    "instances": {
+      "gateway": "f5f97337a96f",
+      "retrieval": "fb192233f757",
+      "generation": "7cdf8dc7379b"
+    },
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "chunk_id": "63d70028-bad5-5397-97d8-d2427869750f",
+        "score": 0.755,
+        "document_id": "3b9719692ad6295ce6b69f67fcb2b63057975bb354e5508c28015323e751f660",
+        "document_name": "motor_insurance.pdf",
+        "page_number": 3,
+        "section": "UBL INSURERS",
+        "text": "UBL INSURERS\n\nLIMITED\n\nMOTOR INSURANCE (PRIVATE CAR)\n\nLIMITATIONS AS TO USE\n\nUse only for social domestic and pleasure purposes and for insured’s business. The Policy does not cover use for hire or reward or for organized\nracing pace-making reliability trial speed testing the carriage of goods (other than samples) in connection with any trade or business or use for\nany purpose in connection with the Motor Trade.\n\nDRIVER: ANY OF THE FOLLOWING\n\n(a) THE INSURED MAY ALSO DRIVE A PRIVATE MOTOR CAR NOT BELONGING TO HIM/HER & NOT HIRED TO HIM/HER UNDER A HIRE\nPURCHASE AGREEMENT.\n(b) ANY OTHER PERSON WHO IS DRIVING ON THE INSURED’S ORDER WITH HIS/HER PERMISSION.\n\nProvided that the person driving holds a licence to drive the Motor Car or has held and is not disqualified for holding or obtaining such a licence.\n\nIMPORTANT NOTICE - |\n\nTHE INSURED IS NOT INDEMNIFIED IF THE VEHICLE IS USED OR DRIVEN OTHERWISE THAN IN ACCORDANCE WITH THIS SCHEDULE\nANY PAYMENT MADE BY THE COMPANY BY REASON OF WIDER TERMS APPEARING IN THE CERTIFICATE INORDER TO COMPLY WITH\nTHE MOTOR VEHICLES ACT, 1939, IS RECOVERABLE FROM THE INSURED. SEE THE CLAUSE HEADED “AVOIDANCE OF CERTAIN TERMS\nAND RIGHT OF RECOVERY.”\n\nIMPORTANT NOTICE - Il\n\nThe Company shall not be liable for any loss and/or damage in respect of the following unless specifically declared for insurance and an\nadditional premium paid.\n\nTelevision\n\nRadio\n\nTape Recorder\n\nRecord Changer\n\nAir Conditioner\n\nAny other item, which is not supplied as standard accessory by manufacturers.\n\nOA hon =\n\nTRANSFER OF INTEREST\n\nThis Policy is not transferable to any other person(s) unless the Company's written consent has been obtained.\n\nIf the Motor Vehicle is disposed off, you must return the Certificate of insurance at once. Failure to do so is a punishable offence under the Motor\nVehicles Act, 1939.\n\nIf the Certificate has been lost, immediate notice must be given to the Company which will advise you what to do.\n\nMARKET VALUE CLAUSE a:\n\nIt is hereby understood and agreed notwithstanding anything to the contrary contained in this policy that in the event of loss or damage to the\nvehicle and/or its accessories for which the company shall be liable necessitating the supply of a part, the liability of the company in respect of\nany such part shall be limited to:\n(i) _ the price quoted in the latest catalogue or price list issued by the Manufacturer or his Agents for the country in which the vehicle is held\nfor repair or\n(ii) if no such catalogue or Price list exists the price list obtaining at the manufacturer",
+        "extraction_method": "ocr"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "32fcb19f-5e73-5068-a44e-e676e2848ada",
+        "score": 0.7241,
+        "document_id": "3b9719692ad6295ce6b69f67fcb2b63057975bb354e5508c28015323e751f660",
+        "document_name": "motor_insurance.pdf",
+        "page_number": 2,
+        "section": ": U",
+        "text": "exceed the Insured’s estimate of the value of the Motor Car (including accessories thereon) as\nspecified in the Schedule or the value of the Motor Car (including accessories thereon) at thetinae of the loss or damage whichever is the less.\n\n4. The Insured shall take all reasonable steps to safeguard the Motor Car from loss or damage and to maintain it in efficient condition and the\nCompany shall have at all times free and full access to examine the Motor Car or any part thereof or any driver or employee of the Insured. In the\nevent of any accident or breakdown the Motor Car shall not be left unattended without proper ‘precautions being taken to prevent further\ndamage or loss and if the Motor Car be driven before the necessary repairs are effected ‘gk sacaa aa 8 of the damage or any further damage to\nthe Motor Car shall be entirely at the Insured’s own risk.\n\n’\na\n\n5. The Company may cancel this Policy by sending seven day's notice by registered letter to the insured at his last known address and in such\nevent will return to the Insured the premium paid less the pro rata portion thereof for the period the Policy has been in force or the Policy may be\ncancelled at any time by the insured on seven day's notice and (provided no claim has arisen during the then current period of insurance) the\ninsured shall be entitled to a return of premium less premium at the Company's short period rates for the period the Policy has been in force.\n\n6. _ if at the time any claim arises under this Policy there is any other existing insurance covering the same loss damage or liability the Company\nshall not be liable to pay or contribute more than its rateable proportion of any loss damage compensation costs or expenses. Provided always\nthat nothing in this condition shall impose on the Company any liability from which but for this conditions it would have been relieved under\nprovision (a) of Section Il-3 of this Policy.\n\n: U\n7. If any difference arises as to the amount to be paid under this Policy (Liability being otherwise admitted) such difference shail be referred to\nthe decision of an Arbitrator to be appointed in writing by the parties in difference or if they cannot agree upon a single Arbitrator to the decision\nof two Arbitrators one to be appointed in writing by each of the parties within one calendar.month‘ after having been required in writing so to do\nby either of the parties or in case the Arbitrators do not agree of an of an Umpire",
+        "extraction_method": "ocr"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "5606faa6-09f0-549f-8940-5ca5ffcb74fd",
+        "score": 0.6999,
+        "document_id": "3b9719692ad6295ce6b69f67fcb2b63057975bb354e5508c28015323e751f660",
+        "document_name": "motor_insurance.pdf",
+        "page_number": 2,
+        "section": "Unknown",
+        "text": "The Company shall not be liable under this Policy in respect of\n(1) any accident loss damage and / or liability caused sustained or incurred outside the Geographical Area\n(2) any claim arising out of any contractual liability\n(3) any accident loss damage and / or liability caused sustained or incurred whilst any Motor Car in respect\nof or in connection with which Insurance is granted under this Policy is\n(a) being used otherwise than-in accordance with the Limitations as to Use or\n(b) being driven by any person other than a driver.\n(4) (a) any accidental loss‘or damage to any property whatsoever or any loss or expense whatsoever resulting or arising\ntherefrom or any consequential loss.\n(b) any liability of whatsoever nature\ndirectly or indirectly caused by or contributed to by or. arising from ionising radiations or contamination by radio-activity from any\nnuclear fuel or from any nuclear waste from the combustion of nuclear fuel. For the purposes of this exception combustion shall\ninclude any self-sustaining process of nuclear fission.\n(5) any accidental loss damage or liability directly or indirectly caused by or contributed to by or arising from nuclear weapons material.\n(6) any accidental loss damage and/or liability caused sustained or incurred after any variation in termination of the Insured’s interest\nin the Motor Car.\n\nThe company shall not be liable in respect of any accident loss damage and/or liability directly or indirectly proximately or remotely\noccasioned by contributed to by or traceable to or arising out of or in connection with war invasion the act of foreign enemies hostilities or\nwarlike operations (whether before or after declaration of war) civil war, mutiny, civil commotion assuming the proportions of or amounting to a\npopular rising military rising rebellion revolution insurrection miiitary or usurped power or any act of any person acting on behalf of or in\nconnection with any organisation with activities directed towards the overthrow by force of the Government de jure or de facto or to the\ninfluencing of it by terrorism or violence or by any direct or indirect consequences of any of the said occurrences and except under Section Il-1 (a)\nof this Policy whilst the Insured or any person driving with the general knowledge and consent of the Insured is under the influence of intoxicating\nliquor or drugs and in the event of any claim hereunder the insured shall prove that the accident loss damage and/or liability arose independently\nof and was connected with or occasioned by or contributed to by or traceable to any of the said occurrence of any consequence thereof and in.",
+        "extraction_method": "ocr"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "9ba25c4a-3f13-5acf-bf2d-7b5d8e991f3c",
+        "score": 0.6769,
+        "document_id": "3b9719692ad6295ce6b69f67fcb2b63057975bb354e5508c28015323e751f660",
+        "document_name": "motor_insurance.pdf",
+        "page_number": 1,
+        "section": "UBL INSURERS",
+        "text": "but not exceeding in all Rs. 500 in respect of any one accident.\n\n4. The insured may authorise the repair of the Motor Car necessitated by damage for which the company may be liable under this policy provided that:-\n(a) _ the estimated cost of such repair does not exceed Rs. 500\n(b) the company is furnished forthwith with a detailed estimate of the cost and\n(c) the insured shall give the company every assistance to see that such repair is necessary and the charge reasonable.\n\nSECTION Ii - LIABILITY TO THIRD PARTIES\n\n1. | The Company will indemnify the Insured in the event of accident caused by or arising out of the usé of the Motor Car against all sums incliding claimant's cost\n\nand expenses which the Insured shall become legally liable to pay in respect of:\n(a) death of or bodily injury to any person but except so far as is necessary to meet the requirements of Section 95 of the Motor Vehicles Act, 1939, the\nCompany shail not be liable where such death or injury arises out of and in the course of the employment of such person by the Insured.\n(b) damage to property other than property belonging to the Insured or held in trust by or in the custody or control of the Insured.”\n\n.\n“\n\n2. The Company will pay all costs and expenses incurred with its written consent.\n\n3. In terms of and subject to the limitation of the indemnity which is granted by this section to the Insured the compen will indemnify any Driver who is driving the\nMotor Car on the insured’s order or with his permission provided that such Driver:\n\n(a) _ is not entitled to indemnity under any other Policy. ;\n(b) shall as though he were the insured observe, fulfil and be subject to the terms exceptions and Condkiong; of ng Policy in so far as they can apply.\n\n4. In terms of and subject to the limitations of the indemnity which is granted by this Section in connection with the + Car the Company will indemnify the\nInsured whilst personally driving a private Motor Car (but not a Motor Cycle) not belonging to him and not hited to him under a hire purchase agreement.\n\n5. Inthe event of the death of any person entitled to indemnity under this policy the Company will in respect of the liability incurred by such person indemnify his\npersonal representatives in the terms of and subject to the limitations of this policy provided that",
+        "extraction_method": "ocr"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "68de9024-fd0b-5f61-be94-3b987b80afd6",
+        "score": 0.669,
+        "document_id": "3b9719692ad6295ce6b69f67fcb2b63057975bb354e5508c28015323e751f660",
+        "document_name": "motor_insurance.pdf",
+        "page_number": 1,
+        "section": "UBL INSURERS",
+        "text": "UBL INSURERS\n\n| TED\n\nHead Office:\n126-C, Jami Commercial, Street No. 14, Phase-Vil, DHA, Karachi, Pakistan.\nUAN: 111-845-111 Fax: (92-21) 35314504\nwww.ublinsurers.com, uilcomplain@ublinsurers.com\n\nPrivate Car Policy\n\nWhereas the insured by a proposal and declaration dated as stated in the schedule which shall be the basis of this contract and is deemed to be incorporated herein\nhas applied to the Company for the insurance hereinafter contained and has paid or agreed to pay the premiun as consideration for such insurance in respect of\naccident loss or damage occurring during the Period of Insurance.\n\nNow this Policy Witnesseth:\nThat subject to the Terms Exceptions and Conditions contained herein or endorsed or otherwise expressed hereon\n\nSECTION 1 - LOSS OR DAMAGE\n\n4. The Company will indemnify the insured against loss of or damage to the Motor Car and / or its accessories whilst thereon by\n(a) accidental external means\n(b) fire external explosion self-ignition or lightning or frost\n(c) burglary, house-breaking or theft\n(d) malicious act\n(e) riot, strike\n(f) flood, hail, wind, hurricane, cyclone, tornado, or typhoon\n(g) earthquake volcanic eruption or other convulsion of nature and\n(h) whilst in transit by air, road rail inland waterway, lift or elevator.\n\n2. The company shall not be liable to make any payment in respect of (a) consequential loss depreciation wear and tear mechanical or electrical break downs\nfailures or breakage (b) damage to tyres and battery unless the Motor Car is damaged at the same time, in such cases the liability of the company is limited to 50\nper cent of the cost of the replacement and (c) loss arising from theft or criminal misappropriations or criminal breach of trust by Insured’s Driver or a Known person.\n\n3. Inthe event of the Motor Car being disabled by reason of loss or damage covered under this policy the company will bear the reasonable cost of protection and\nremoval to the nearest repairers and of redelivery to the insured but not exceeding in all Rs. 500 in respect of any one accident.\n\n4. The insured may authorise the repair of the Motor Car necessitated by damage for which the company may be liable under this policy provided that:-\n(a) _ the",
+        "extraction_method": "ocr"
+      }
+    ]
+  },
+  {
+    "test_passed": true,
+    "expected_abstained": true,
+    "request_id": "eb95856c-8fd4-455b-8e18-36cc15b64175",
+    "question": "What is the price of Bitcoin today?",
+    "answer": "I do not have sufficient information in the provided insurance policy documents to answer this question.",
+    "abstained": true,
+    "sources": [],
+    "model": "openai/gpt-oss-20b",
+    "retrieval": {
+      "collection": "insurance_512_10",
+      "top_k": 5,
+      "retrieved_count": 5,
+      "metadata_filter_applied": false,
+      "selected_documents": []
+    },
+    "usage": {
+      "input_tokens": 1821,
+      "output_tokens": 91,
+      "total_tokens": 1912
+    },
+    "estimated_cost_usd": 0.00034233,
+    "timings": {
+      "embedding_seconds": 0.0835,
+      "qdrant_seconds": 0.0104,
+      "retrieval_service_seconds": 0.1091,
+      "llm_seconds": 22.7612,
+      "generation_service_seconds": 22.7736,
+      "end_to_end_seconds": 22.883
+    },
+    "instances": {
+      "gateway": "c42951e394fa",
+      "retrieval": "15146f177a06",
+      "generation": "7cdf8dc7379b"
+    },
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "chunk_id": "88d8483a-6a40-538f-b061-1273e05b3e80",
+        "score": 0.491,
+        "document_id": "8d2a051fcdd9761e7e63652d6b16740b026e6217d477a2b9cc94dfac2b6375f3",
+        "document_name": "home_insurance.pdf",
+        "page_number": 11,
+        "section": "INDUSTRIAL AND/OR MANUFACTURING RISKS",
+        "text": "shops, not exceeding 1 per cent of the value of the stock in each shop) shall\nnot be deemed a breach of this warranty provided that the 1 per cent allowance shall in no instance include more\nthan six gallons of petrol or other volatile spirit.\n\nWarranted that, during the currency of this policy, no inflammable liquid having a flash point below. 150°F (close\ntest) or paints or vamishes or disinfectant liquids or insecticides or turpentine or thinners in sealed tins or drums\nhaving a flash point below73°F (close test) or kerosene be stored in excess of six gallons or | per cent of the total\nvalue of the stock (or, in the case of a building embracing a number of retail shops, in excess of 1 percent of the\nvalue of the stock in each shop), whichever is less.\n\nWarranted that, daritie the currency of this policy, no inflammable liquid having a flash point below 150°F (close\n\n‘test) or paints or vamishes or disinfectants liquids or insecticides or turpentineor thinners having a flash-point\n\nbelow 73°F (close test) or kerosene be stored in excess of forty gallons which quantity must always be kept in\nproperly closed tins.\n\nWarranted that, during the currency of this policy, no portion of the premises herein described, be used for the\nmanufacture or the deposit of merchandise.\n\nWarranted that, during the currency of this policy, the said stove and/or fireplace be securely set in masonry or\nconcrete and protected by a metal fender, the flue or chimney being of pucca or iron construction and free from\ncontact with wood work.\n\nWarranted that,during the currency of this policy,the said premises are silent, no part of the machinery being used\nfor the purpose of manufacture, all raw material, stock in process and finished goods being removed from the\n\npremises to which this insurance applies.\nINDUSTRIAL AND/OR MANUFACTURING RISKS\n\nWarranted that, during the currency of this policy, no process of manufacture be carried on between the hours of\n9.00 RM and 5.00A.M.\n\nWarranted that,during the currency of this policy, no process of manufacture be carried on by artificial light, other\nthan electric light.",
+        "extraction_method": "ocr"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "d5a101ed-275c-5e88-9eb8-5d107e4a2d78",
+        "score": 0.4756,
+        "document_id": "cdc020b0c31acdd9fee680f6cd986eac1fb958dc4a6dcedf0549f0f70a7a0880",
+        "document_name": "international_travel.pdf",
+        "page_number": 3,
+        "section": "PKR",
+        "text": "00\n14\n1,409.25\n1,973.25\n2,255.25\n21\n2,114.25\n2,960.25\n3,383.25\n1 month\n3,121.50\n4,369.50\n4,994.25\n2 month\n6,242.25\n8,739.75\n9,987.75\n3 month\n9,263.25\n12,968.25\n14,820.75\nsum insured but limited to US$ 2,500\nCoverage for \"Coronavirus - Covid -19 would be included in actual\nPay additional premium for getting extra coverage according to following",
+        "extraction_method": "native"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "a6bdfb30-5f2c-551c-8bb5-3b8a07bc7c79",
+        "score": 0.4755,
+        "document_id": "3b9719692ad6295ce6b69f67fcb2b63057975bb354e5508c28015323e751f660",
+        "document_name": "motor_insurance.pdf",
+        "page_number": 3,
+        "section": "DEPRECIATION CLAUSE (APPLICABLE ON ALL REPLACEMENTS)",
+        "text": "(i) _ the price quoted in the latest catalogue or price list issued by the Manufacturer or his Agents for the country in which the vehicle is held\nfor repair or\n(ii) if no such catalogue or Price list exists the price list obtaining at the manufacturer's works plus the reasonable cost of transport\notherwise than by air to the country in which the vehicle is held for repair and any cate aoe duties &/or charges which may be\ncompulsorily incurred\n\nand (b) the reasonable cost of fitting such parts. i\n\nIt is further declared and agreed that if in the event of any claim for loss &/or damage, the insured’s estimate of value stated in the schedule\nhereto is less than the full market value (which includes such components as customs duty and sales tax), the liability of the Company for such\nloss or damage to the vehicle or parts thereof will be reduced in the same proportion which the insured's estimate of value stated in the Schedule\nhereto bears to the market value at the time of loss.\n\nNothing in this endorsement shall affect the allowance for depreciation of the vehicle or parts thereof as is normally made on used vehicles.\nSubject otherwise to the Terms, Exceptions, Conditions and Limitations of the Policy.\n\nDEPRECIATION CLAUSE (APPLICABLE ON ALL REPLACEMENTS)\n\nIt is a condition of this insurance that in the event of claim, following rates of depreciation will be applied on all replacements. irffcluding glass and\nplastic items. The charge of depreciation is from year of manufacturing of vehicle and not the year of registration.\n\nAge of Vehicle\n0-6 Months\n7-12 Months\n13-24 Months\n25-36 Months\n37-48 Months\n49-60 Months\nOlder than 60 Months\n\n» Depreciation",
+        "extraction_method": "ocr"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "96def76c-3235-589d-a418-7faadad67d2c",
+        "score": 0.47,
+        "document_id": "ae80d89e9b74db65e7a071025f62f9300f9fcad3274ed324b424840af0f52413",
+        "document_name": "domestic_travel.pdf",
+        "page_number": 19,
+        "section": "Unknown",
+        "text": "العےق ےس قلعت رےنھک واےل پ ایسیل وہڈلر ، آزاد ومجں ریمشک / تگلگ اتستلبن اسی ای یس یپ\nےس روجع رکتکست ںیہ۔\nت\n\nThis PDF document was edited with Icecream PDF Editor. Upgrade to PRO to remove watermark.",
+        "extraction_method": "native"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "c3135c78-4063-53d7-b3d8-9f61a708821e",
+        "score": 0.4658,
+        "document_id": "ae80d89e9b74db65e7a071025f62f9300f9fcad3274ed324b424840af0f52413",
+        "document_name": "domestic_travel.pdf",
+        "page_number": 15,
+        "section": "Unknown",
+        "text": "4. Loss of Documents (CNIC and Driving License):\n(xvii)\nPolice Report obtained within 24 hours of becoming aware of the theft\n(xviii)\nBills/ receipts of expenses incurred in obtaining fresh or duplicate passport\n\n5. Flight Cancellation & Delayed Departure:\n\n(i) Original bills/ invoices of reasonable additional expenses incurred and/ or proof of cancellation\ncharges levied by the carriers\n(ii) receipts or proof against meal and transport expenses\n\n6. Accidental Damage to Laptop:\n\n(i) For other claims, you need a duly filled in claim form\n(ii) Police Report obtained within 24 hours of becoming aware of the theft\n(iii) ID proof of laptop purchaser\n\nPlease note that submission of above mentioned documents or any other documents shall not mean\nentitlement to a clam. ESTIC AIR TRAV",
+        "extraction_method": "native"
+      }
+    ]
+  },
+  {
+    "test_passed": true,
+    "expected_abstained": true,
+    "request_id": "86a49d28-4daf-495a-bee6-e60701124576",
+    "question": "Who won the FIFA World Cup in 2022?",
+    "answer": "I do not have sufficient information in the provided insurance policy documents to answer this question.",
+    "abstained": true,
+    "sources": [],
+    "model": "openai/gpt-oss-20b",
+    "retrieval": {
+      "collection": "insurance_512_10",
+      "top_k": 5,
+      "retrieved_count": 5,
+      "metadata_filter_applied": false,
+      "selected_documents": []
+    },
+    "usage": {
+      "input_tokens": 1942,
+      "output_tokens": 96,
+      "total_tokens": 2038
+    },
+    "estimated_cost_usd": 0.0003647,
+    "timings": {
+      "embedding_seconds": 0.164,
+      "qdrant_seconds": 0.1882,
+      "retrieval_service_seconds": 0.3743,
+      "llm_seconds": 22.0952,
+      "generation_service_seconds": 22.1475,
+      "end_to_end_seconds": 22.5218
+    },
+    "instances": {
+      "gateway": "f5f97337a96f",
+      "retrieval": "fb192233f757",
+      "generation": "0b9f6ffcbaf8"
+    },
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "chunk_id": "b2ce1ed8-ccea-5d8c-be5a-02e5f5e18251",
+        "score": 0.4972,
+        "document_id": "ae80d89e9b74db65e7a071025f62f9300f9fcad3274ed324b424840af0f52413",
+        "document_name": "domestic_travel.pdf",
+        "page_number": 12,
+        "section": "Unknown",
+        "text": "suicide, attempted suicide (whether sane or insane) or intentionally self-inflicted Injury or\nillness, or sexually transmitted conditions, mental or nervous disorder, anxiety, stress or\ndepression, Acquired Immune Deficiency Syndrome (AIDS), Human Immune-deficiency Virus (HIV)\ninfection; or\n\nserving in any branch of the Military or Armed Forces of any country, whether in peace or War, and\nin such an event We, upon written notification by the Policyholder, shall return the pro rata premium\nfor any such covered period of service under the circumstances described in a Hazard; or\n\nbeing under the influence of drugs, alcohol, or other intoxicants or hallucinogens unless properly\nprescribed by a Physician and taken as prescribed; or\n\nparticipation in an actual or attempted felony, riot, crime, misdemeanor, (excluding traffic\nviolations) or civil commotion; or\n\noperating or learning to operate any aircraft, or performing duties as a member of the crew on any\naircraft; or Scheduled Aircraft.; or\n\nWar, civil war, invasion, insurrection, revolution, act of foreign enemy, hostilities (whether War\nbe declared or not), rebellion, mutiny, use of military power or usurpation of government or\nmilitary power; or\n\nany loss, damage cost or expense of whatsoever nature directly or indirectly caused by, resulting\nfrom or in connection with any Act of Terrorism regardless of any other cause or event contributing\nconcurrently or in any other sequence to the loss. The warranty also excludes loss, damage, cost\nor expenses of whatsoever nature directly or indirectly caused by, resulting from or in\nconnection with any action taken in controlling, preventing, suppressing or in any way relating to\naction taken in respect of any act of terrorism. If the Company alleges that by reason of this\n\nExclusion, any loss, damage, cost or expenses is not covered by this Insurance the burden of proving\nthe contrary shall be upon the Insured. ;or\n\nthe intentional use of military force to intercept, prevent, or mitigate any known or suspected\nTerrorist Act; or\n\nionising radiation or contamination by radioactivity from any nuclear fuel or from any nuclear waste\nfrom burning nuclear fuel; or\n\nthe radioactive, toxic, explosive or other dangerous properties of any explosive nuclear\nequipment or any part of that equipment; or",
+        "extraction_method": "native"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "96def76c-3235-589d-a418-7faadad67d2c",
+        "score": 0.4947,
+        "document_id": "ae80d89e9b74db65e7a071025f62f9300f9fcad3274ed324b424840af0f52413",
+        "document_name": "domestic_travel.pdf",
+        "page_number": 19,
+        "section": "Unknown",
+        "text": "العےق ےس قلعت رےنھک واےل پ ایسیل وہڈلر ، آزاد ومجں ریمشک / تگلگ اتستلبن اسی ای یس یپ\nےس روجع رکتکست ںیہ۔\nت\n\nThis PDF document was edited with Icecream PDF Editor. Upgrade to PRO to remove watermark.",
+        "extraction_method": "native"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "50828c74-1f29-5eba-961d-fba20a4135f4",
+        "score": 0.4912,
+        "document_id": "ae80d89e9b74db65e7a071025f62f9300f9fcad3274ed324b424840af0f52413",
+        "document_name": "domestic_travel.pdf",
+        "page_number": 3,
+        "section": "WE/US/OUR:",
+        "text": "Policy Holder:\nmeans the physical person(s) or the entity named in the Policy Schedule who executed the Policy Schedule\nand is (are) responsible for payment of premium\nReasonable Additional Expenses:\nmeans any expenses for meals and lodging which were necessarily incurred as the result of a covered hazard\nand which were not provided by the Common Carrier or any other party free of charge\nMaximum Insured Age:\n65 years\nSerious injury:\nAn injury, which in the opinion of the Company’s medical team, which involves risk of death\nScheduled Airline\nmeans any civilian aircraft operated by a civilian scheduled air carrier holding a certificate, license or\nsimilar authorization for civilian scheduled air carrier transport issued by the country of the aircraft’s registry,\nand which in accordance therewith flies, maintains and publishes tariffs for regular\npassenger service between named cities at regular and specified times, on regular or chartered flights\noperated by such carrier.\n\nStrike:\nmeans any labor disagreement which interferes with the normal departure and arrival of a Common Carrier,\nand is defined as legal by the relevant authorities in the respective countries.\n\nWar:\nmeans war, whether declared or not, or any warlike activities, including use of military force by any sovereign\nnation to achieve economic, geographic, nationalistic, political, racial, religious or other ends.\n\nWE/US/OUR:\nmeans UBL Insurers Limited\n\nYou/Your/Yourself:\nmeans the Policy Holder and/or Insured(s) who is detailed in the Policy Schedule",
+        "extraction_method": "native"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "b7d58026-712d-59a7-920c-0adfe4f33e78",
+        "score": 0.4912,
+        "document_id": "cdc020b0c31acdd9fee680f6cd986eac1fb958dc4a6dcedf0549f0f70a7a0880",
+        "document_name": "international_travel.pdf",
+        "page_number": 22,
+        "section": "INTERNATIONAL MEDICAL ASSISTANCE:",
+        "text": "dependent children are left unattended due to Member’s hospitalization abroad, AA\nwill organize one way ticket(s) to organize for Member’s dependent children (below 18 years) to be sent\nback to their place of residence. If escort is required, AA will also make such arrangement.\n10. Repatriation of Mortal Remains\nIn the event of death, AA will arrange and pay for repatriation of member’s mortal remains to his/her\nCountry of Residence.",
+        "extraction_method": "native"
+      },
+      {
+        "rank": 5,
+        "chunk_id": "285cc583-a174-511b-9d1f-c2d38cc2d00d",
+        "score": 0.486,
+        "document_id": "8d2a051fcdd9761e7e63652d6b16740b026e6217d477a2b9cc94dfac2b6375f3",
+        "document_name": "home_insurance.pdf",
+        "page_number": 9,
+        "section": "RIOT AND STRIKE ENDORSEMENT",
+        "text": "loss or damage directly or indirectly caused by or arising from orin consequence\nof or contributed to by ionising radiations or contamination by radioactivity from any nuclear fuel or from\nany nuclear waste from the‘combustion of nuclear fuel. For the purposes of this Condition I (ii) only”\ncombustion shall include any self-sustaining process of nuclear fission.\n\nIl This insurance does not cover any loss, damage, cost or expense of whatsoever nature directly or indirectly caused by,\nresulting from, happening ‘through, arising out of, or in connection with any of the under mentioned occurrences regardless of\nany other cause or event contributing concurrently or in any other sequence to the loss, damage, cost or expense,\n\n(a) War, invasion, act of foreign enemy, hostilities or warlike operations rae war be declared or-not), civil war.\n\n(b) Mutiny, civil commotion assuming the proportions of or amounting to a popular rising, military rising, insurrection, ,\n- rebellion, revolution, military or usurped power, martial law or state of siege or any of the events or causes which\n4 determine the proclamation or maintenance of martial law or state of siege.\n\n‘(c). Any act of terrorism — For the purpose of this endorsement an act of terrorism means an act, including but not limited\nto the use of force or violence and/or the threat thereof, or an act harmful to human life, tangible or intangible property\nor infrastructure, of any person or group(s)-of persons, whether acting alone or on behalf of or in connection with any\norganisation(s) or government(s), committed for political, religious, ideological or similar purposes-including the\nintention to influence any government and/or to put the public, or any section of the public, in fear.\n\nPoE",
+        "extraction_method": "ocr"
+      }
+    ]
+  }
+]

@@ -1,0 +1,189 @@
+name: ragops-assignment
+
+services:
+
+  # Qdrant vector database
+  qdrant:
+    image: qdrant/qdrant:v1.20.3
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:6333:6333"
+    volumes:
+      - qdrant_storage:/qdrant/storage
+    networks:
+      - ragops-network
+
+  # HAProxy load balancer
+  haproxy:
+    image: haproxy:3.2-alpine
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8000:8000"
+      - "127.0.0.1:8404:8404"
+    expose:
+      - "8001"
+      - "8002"
+      - "8003"
+    volumes:
+      - ./infra/haproxy/haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro
+    networks:
+      - ragops-network
+
+  # Embedding service
+  embedding:
+    image: ragops-embedding:1.0
+    build:
+      context: .
+      dockerfile: services/embedding/Dockerfile
+    restart: unless-stopped
+    environment:
+      FASTEMBED_CACHE_PATH: /app/model_cache
+      MODEL_THREADS: "2"
+      EMBEDDING_MAX_QUEUED_REQUESTS: "8"
+    volumes:
+      - embedding_cache:/app/model_cache
+    expose:
+      - "8001"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/health', timeout=5)"
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 180s
+    networks:
+      - ragops-network
+
+  # Retrieval service
+  retrieval:
+    image: ragops-retrieval:1.0
+    build:
+      context: .
+      dockerfile: services/retrieval/Dockerfile
+    restart: unless-stopped
+    environment:
+      QDRANT_URL: http://qdrant:6333
+      EMBEDDING_URL: http://haproxy:8001
+    expose:
+      - "8002"
+    depends_on:
+      haproxy:
+        condition: service_started
+      qdrant:
+        condition: service_started
+      embedding:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8002/health', timeout=5)"
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    networks:
+      - ragops-network
+
+  # Generation service
+  generation:
+    image: ragops-generation:1.0
+    build:
+      context: .
+      dockerfile: services/generation/Dockerfile
+    restart: unless-stopped
+    environment:
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GENERATION_MODE: ${GENERATION_MODE:-real}
+      SIMULATE_PROVIDER_FAILURE: ${SIMULATE_PROVIDER_FAILURE:-0}
+      MOCK_DELAY_SECONDS: ${MOCK_DELAY_SECONDS:-0.2}
+      GROQ_MODEL: ${GROQ_MODEL:-openai/gpt-oss-20b}
+      GROQ_INPUT_COST_PER_MILLION: ${GROQ_INPUT_COST_PER_MILLION:-0.17}
+      GROQ_OUTPUT_COST_PER_MILLION: ${GROQ_OUTPUT_COST_PER_MILLION:-0.36}
+    expose:
+      - "8003"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8003/health', timeout=5)"
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    networks:
+      - ragops-network
+
+  # API Gateway
+  gateway:
+    image: ragops-gateway:1.0
+    build:
+      context: .
+      dockerfile: services/gateway/Dockerfile
+    restart: unless-stopped
+    environment:
+      RETRIEVAL_URL: http://haproxy:8002
+      GENERATION_URL: http://haproxy:8003
+    expose:
+      - "8000"
+    depends_on:
+      haproxy:
+        condition: service_started
+      retrieval:
+        condition: service_healthy
+      generation:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)"
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    networks:
+      - ragops-network
+
+  # Offline ingestion pipeline
+  ingestion:
+    image: ragops-ingestion:1.0
+    build:
+      context: .
+      dockerfile: services/ingestion/Dockerfile
+    profiles:
+      - ingestion
+    environment:
+      QDRANT_URL: http://qdrant:6333
+      EMBEDDING_URL: http://haproxy:8001
+      TESSERACT_CMD: /usr/bin/tesseract
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      haproxy:
+        condition: service_started
+      qdrant:
+        condition: service_started
+      embedding:
+        condition: service_healthy
+    networks:
+      - ragops-network
+
+# Persistent storage
+volumes:
+  qdrant_storage:
+    external: true
+
+  embedding_cache:
+    driver: local
+
+# Docker internal network
+networks:
+  ragops-network:
+    driver: bridge

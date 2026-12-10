@@ -1,0 +1,11 @@
+﻿CONTAINER ID   NAME                             CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+836e1f20bf10   ragops-assignment-embedding-2    0.60%     294.5MiB / 3.764GiB   7.64%     34.3kB / 38.3kB   0B / 123kB        7
+0b9f6ffcbaf8   ragops-assignment-generation-2   0.40%     43.57MiB / 3.764GiB   1.13%     158kB / 212kB     0B / 0B           2
+7cdf8dc7379b   ragops-assignment-generation-1   0.33%     43.82MiB / 3.764GiB   1.14%     149kB / 197kB     0B / 0B           2
+fb192233f757   ragops-assignment-retrieval-2    1.48%     82.55MiB / 3.764GiB   2.14%     1.83MB / 1.89MB   0B / 0B           5
+f5f97337a96f   ragops-assignment-gateway-2      0.30%     39.55MiB / 3.764GiB   1.03%     1.04MB / 1.32MB   0B / 0B           3
+c42951e394fa   ragops-assignment-gateway-1      0.32%     39.27MiB / 3.764GiB   1.02%     1.15MB / 1.49MB   0B / 0B           2
+15146f177a06   ragops-assignment-retrieval-1    0.38%     82.51MiB / 3.764GiB   2.14%     2.51MB / 2.61MB   0B / 0B           5
+b91139124521   ragops-assignment-haproxy-1      0.35%     12.6MiB / 3.764GiB    0.33%     9.91MB / 7.85MB   0B / 0B           5
+bfa340ca92bf   ragops-assignment-qdrant-1       0.19%     27.38MiB / 3.764GiB   0.71%     1.53MB / 1.64MB   53.2kB / 12.3kB   23
+10b3b9af3968   ragops-assignment-embedding-1    1.06%     298.3MiB / 3.764GiB   7.74%     1.26MB / 2.15MB   0B / 123kB        11

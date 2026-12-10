@@ -1,0 +1,45 @@
+﻿{
+    "status":  "success",
+    "data":  {
+                 "alerts":  [
+                                {
+                                    "labels":  {
+                                                   "alertname":  "HighRagLatency",
+                                                   "severity":  "warning"
+                                               },
+                                    "annotations":  {
+                                                        "summary":  "HighRagLatency"
+                                                    },
+                                    "state":  "firing",
+                                    "activeAt":  "2026-12-10T12:14:27.969113042Z",
+                                    "value":  "1.9e+01"
+                                },
+                                {
+                                    "labels":  {
+                                                   "alertname":  "HighRagErrorRate",
+                                                   "severity":  "warning"
+                                               },
+                                    "annotations":  {
+                                                        "summary":  "HighRagErrorRate"
+                                                    },
+                                    "state":  "firing",
+                                    "activeAt":  "2026-12-10T12:14:12.969113042Z",
+                                    "value":  "2.5e-01"
+                                },
+                                {
+                                    "labels":  {
+                                                   "alertname":  "RagServiceUnavailable",
+                                                   "instance":  "172.18.0.8:8003",
+                                                   "job":  "generation",
+                                                   "severity":  "warning"
+                                               },
+                                    "annotations":  {
+                                                        "summary":  "RagServiceUnavailable"
+                                                    },
+                                    "state":  "firing",
+                                    "activeAt":  "2026-12-10T12:16:57.969113042Z",
+                                    "value":  "0e+00"
+                                }
+                            ]
+             }
+}

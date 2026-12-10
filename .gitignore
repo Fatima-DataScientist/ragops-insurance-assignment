@@ -1,0 +1,12 @@
+venv/
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+backups/
+model_cache/
+*.zip

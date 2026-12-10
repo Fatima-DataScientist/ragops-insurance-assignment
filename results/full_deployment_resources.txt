@@ -1,0 +1,16 @@
+﻿CONTAINER ID   NAME                                CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+7d39890b7e85   ragops-assignment-gateway-1         0.26%     42.39MiB / 3.764GiB   1.10%     504kB / 1.11MB    6.63MB / 0B       3
+0a80e0a2704e   ragops-assignment-retrieval-1       0.29%     84.57MiB / 3.764GiB   2.19%     935kB / 1.52MB    12MB / 0B         5
+8fa41721c54d   ragops-assignment-qdrant-node-3-1   2.98%     127.9MiB / 3.764GiB   3.32%     5.42MB / 5.72MB   65.5kB / 77.8kB   27
+662c8e5d7d1c   ragops-assignment-qdrant-node-2-1   1.61%     138.8MiB / 3.764GiB   3.60%     3.17MB / 3.49MB   1.61MB / 77.8kB   27
+6eaae6ef12bf   ragops-assignment-haproxy-1         0.74%     18.21MiB / 3.764GiB   0.47%     3.48MB / 2.68MB   7.99MB / 0B       5
+71adc244b074   ragops-assignment-qdrant-node-1-1   1.52%     134.8MiB / 3.764GiB   3.50%     3.76MB / 3.99MB   4.15MB / 81.9kB   27
+d383f4bfcbad   ragops-assignment-qdrant-1          0.16%     26.24MiB / 3.764GiB   0.68%     10.1kB / 4.15kB   8.55MB / 16.4kB   23
+280996aee7f3   ragops-assignment-embedding-1       15.02%    305.7MiB / 3.764GiB   7.93%     338kB / 888kB     18.1MB / 123kB    11
+280fd3dfa72d   ragops-assignment-loki-1            38.36%    165.1MiB / 3.764GiB   4.28%     844kB / 91.5kB    123MB / 4.06MB    10
+02bbb4c00679   ragops-assignment-prometheus-1      23.77%    52.64MiB / 3.764GiB   1.37%     4.14MB / 554kB    22.1MB / 1.88MB   10
+54efc4d69686   ragops-assignment-generation-1      54.97%    45.43MiB / 3.764GiB   1.18%     414kB / 917kB     1.6MB / 0B        2
+c3fb44ccea14   ragops-assignment-grafana-1         0.84%     183MiB / 3.764GiB     4.75%     25.6MB / 756kB    129MB / 99.2MB    16
+dad3ff8b624f   ragops-assignment-alloy-1           8.59%     60.05MiB / 3.764GiB   1.56%     95.5kB / 842kB    3.23MB / 5.52MB   11
+eb34d45c496b   ragops-assignment-pushgateway-1     0.00%     27.32MiB / 3.764GiB   0.71%     46.5kB / 206kB    19.3MB / 0B       10
+5fe97cd6975b   ragops-assignment-cadvisor-1        3.51%     65.53MiB / 3.764GiB   1.70%     62.6kB / 1.27MB   43.7MB / 0B       12

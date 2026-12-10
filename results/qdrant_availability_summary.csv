@@ -1,0 +1,4 @@
+"Phase","Requests","Successful","Failed","AverageLatency"
+"baseline","10","10","0","1.649"
+"node_failure","10","10","0","1.1563"
+"recovery","10","10","0","1.17"

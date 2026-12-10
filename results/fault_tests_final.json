@@ -1,0 +1,39 @@
+[
+  {
+    "scenario": "two embedding replicas",
+    "status": 200,
+    "expected": [
+      200
+    ],
+    "passed": true,
+    "seconds": 4.339636800024891
+  },
+  {
+    "scenario": "one embedding replica stopped",
+    "status": 200,
+    "expected": [
+      200
+    ],
+    "passed": true,
+    "seconds": 1.9459133000054862
+  },
+  {
+    "scenario": "simulated upstream provider failure",
+    "status": 503,
+    "expected": [
+      503,
+      504
+    ],
+    "passed": true,
+    "seconds": 1.219321000011405
+  },
+  {
+    "scenario": "provider recovered",
+    "status": 200,
+    "expected": [
+      200
+    ],
+    "passed": true,
+    "seconds": 3.147757600003388
+  }
+]

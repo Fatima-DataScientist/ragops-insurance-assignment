@@ -1,0 +1,9 @@
+pymupdf
+pytesseract
+pillow
+transformers
+huggingface-hub
+qdrant-client
+httpx
+python-dotenv
+prometheus-client

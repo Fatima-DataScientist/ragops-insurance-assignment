@@ -1,0 +1,39 @@
+{
+  "faithfulness": {
+    "mean": 0.9736363636363636,
+    "n": 22
+  },
+  "answer_relevancy": {
+    "mean": 0.9954545454545455,
+    "n": 22
+  },
+  "answer_correctness": {
+    "mean": 0.9931818181818182,
+    "n": 22
+  },
+  "context_precision": {
+    "mean": 0.28181818181818186,
+    "n": 22
+  },
+  "context_recall": {
+    "mean": 1.0,
+    "n": 22
+  },
+  "correct_abstention": {
+    "mean": null,
+    "n": 0
+  },
+  "latency_seconds": {
+    "mean": 4.176378904541542,
+    "n": 22
+  },
+  "cost": {
+    "mean": 0.0004934722727272727,
+    "n": 22
+  },
+  "tokens": {
+    "mean": 2595.2727272727275,
+    "n": 22
+  },
+  "errors": 11
+}

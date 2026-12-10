@@ -1,0 +1,39 @@
+﻿{
+    "passed":  2,
+    "failed":  2,
+    "timestamp":  "2026-12-10T04:49:12.0039569+05:00",
+    "total_tests":  4,
+    "replicas":  {
+                     "qdrant":  1,
+                     "gateway":  2,
+                     "retrieval":  2,
+                     "embedding":  1,
+                     "haproxy":  1,
+                     "generation":  2
+                 },
+    "failures":  [
+                     {
+                         "question":  "What are the exclusions of motor insurance?",
+                         "end_to_end_latency_seconds":  27.9888,
+                         "root_cause":  "Citation metadata mismatch",
+                         "inline_citations":  [
+                                                  "S1",
+                                                  "S3",
+                                                  "S4"
+                                              ],
+                         "declared_citations":  [
+                                                    "S1",
+                                                    "S3",
+                                                    "S4",
+                                                    "S5"
+                                                ],
+                         "llm_latency_seconds":  27.8781
+                     },
+                     {
+                         "root_cause":  "Groq RateLimitError",
+                         "http_status":  503,
+                         "question":  "What is the price of Bitcoin today?"
+                     }
+                 ],
+    "experiment":  "partial_horizontal_scaling"
+}

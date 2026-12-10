@@ -1,0 +1,44 @@
+﻿[
+    {
+        "NodePort":  6336,
+        "PeerID":  1808477335341653,
+        "ShardID":  0,
+        "Points":  25,
+        "State":  "Active"
+    },
+    {
+        "NodePort":  6336,
+        "PeerID":  1808477335341653,
+        "ShardID":  1,
+        "Points":  32,
+        "State":  "Active"
+    },
+    {
+        "NodePort":  6337,
+        "PeerID":  2272443105497660,
+        "ShardID":  1,
+        "Points":  32,
+        "State":  "Active"
+    },
+    {
+        "NodePort":  6337,
+        "PeerID":  2272443105497660,
+        "ShardID":  2,
+        "Points":  41,
+        "State":  "Active"
+    },
+    {
+        "NodePort":  6338,
+        "PeerID":  3713109972810393,
+        "ShardID":  0,
+        "Points":  25,
+        "State":  "Active"
+    },
+    {
+        "NodePort":  6338,
+        "PeerID":  3713109972810393,
+        "ShardID":  2,
+        "Points":  41,
+        "State":  "Active"
+    }
+]

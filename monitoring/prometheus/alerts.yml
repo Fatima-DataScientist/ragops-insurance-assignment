@@ -1,0 +1,29 @@
+groups:
+- name: ragops
+  rules:
+  - alert: HighRagLatency
+    annotations:
+      summary: HighRagLatency
+    expr: histogram_quantile(0.95, sum by (le) (rate(gateway_duration_seconds_bucket[5m])))
+      > 10
+    for: 1m
+    labels:
+      severity: warning
+  - alert: HighRagErrorRate
+    annotations:
+      summary: HighRagErrorRate
+    expr: sum(rate(gateway_requests_total{status="error"}[5m])) / clamp_min(sum(rate(gateway_requests_total[5m])),
+      0.000001) > 0.05
+    for: 1m
+    labels:
+      severity: warning
+  - alert: RagServiceUnavailable
+    annotations:
+      summary: RagServiceUnavailable
+    expr: (up{job=~"gateway|embedding|retrieval|generation|qdrant-node-.*"} == 0)
+      or absent(up{job="gateway"}) or absent(up{job="embedding"}) or absent(up{job="retrieval"})
+      or absent(up{job="generation"}) or absent(up{job="qdrant-node-1"}) or absent(up{job="qdrant-node-2"})
+      or absent(up{job="qdrant-node-3"})
+    for: 1m
+    labels:
+      severity: warning

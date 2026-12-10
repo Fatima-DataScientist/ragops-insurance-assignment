@@ -1,0 +1,6 @@
+httpx
+python-dotenv
+groq
+locust
+matplotlib
+PyYAML

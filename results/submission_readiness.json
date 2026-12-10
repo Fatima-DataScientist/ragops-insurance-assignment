@@ -1,0 +1,131 @@
+{
+  "question_dataset": {
+    "count": 50,
+    "categories": {
+      "simple factual": 15,
+      "complex conditional": 10,
+      "cross-document reasoning": 10,
+      "exclusions and limitations": 5,
+      "unanswerable": 5,
+      "irrelevant": 5
+    },
+    "matches_required_distribution": true,
+    "expected_abstentions": 10
+  },
+  "evaluation": {
+    "required": [
+      "insurance_1024_10_k5",
+      "insurance_256_10_k5",
+      "insurance_512_0_k5",
+      "insurance_512_10_k10",
+      "insurance_512_10_k3",
+      "insurance_512_10_k5",
+      "insurance_512_20_k5"
+    ],
+    "missing": [
+      "insurance_1024_10_k5",
+      "insurance_256_10_k5",
+      "insurance_512_0_k5",
+      "insurance_512_10_k10",
+      "insurance_512_10_k3",
+      "insurance_512_20_k5"
+    ],
+    "complete": [],
+    "incomplete": [
+      {
+        "configuration": "baseline_partial",
+        "successful_questions": 0,
+        "abstention_questions": 0,
+        "errors": 0
+      },
+      {
+        "configuration": "insurance_512_10_k5",
+        "successful_questions": 25,
+        "abstention_questions": 0,
+        "errors": 8
+      }
+    ]
+  },
+  "load_testing": {
+    "mock": {
+      "runs": [
+        "load_mock_20261210_191106",
+        "load_mock_20261210_191323",
+        "load_mock_20261210_193238",
+        "load_mock_20261210_194836",
+        "load_mock_20261210_195223",
+        "load_mock_20261210_195513",
+        "load_mock_20261210_200441",
+        "load_mock_20261210_201745",
+        "load_mock_20261210_203008"
+      ],
+      "best_run": "load_mock_20261210_200441",
+      "covered_combinations": [
+        "r1_u1",
+        "r1_u10",
+        "r1_u100",
+        "r1_u25",
+        "r1_u50",
+        "r2_u1",
+        "r2_u10",
+        "r2_u100",
+        "r2_u25",
+        "r2_u50"
+      ],
+      "missing_combinations": [
+        "r4_u1",
+        "r4_u10",
+        "r4_u100",
+        "r4_u25",
+        "r4_u50"
+      ],
+      "complete": false
+    },
+    "real": {
+      "runs": [],
+      "best_run": null,
+      "covered_combinations": [],
+      "missing_combinations": [
+        "r1_u1",
+        "r1_u10",
+        "r1_u100",
+        "r1_u25",
+        "r1_u50",
+        "r2_u1",
+        "r2_u10",
+        "r2_u100",
+        "r2_u25",
+        "r2_u50",
+        "r4_u1",
+        "r4_u10",
+        "r4_u100",
+        "r4_u25",
+        "r4_u50"
+      ],
+      "complete": false
+    }
+  },
+  "submission_evidence": {
+    "screenshots": [
+      "Screenshot (482).png",
+      "Screenshot (483).png",
+      "Screenshot (484).png",
+      "Screenshot (485).png"
+    ],
+    "live_url": null,
+    "required_files_present": {
+      "README.md": true,
+      "docker-compose.yml": true,
+      "docker-compose.cluster.yml": true,
+      "docker-compose.monitoring.yml": true,
+      "docs/technical-report.md": true
+    }
+  },
+  "submission_ready": false,
+  "blockers": [
+    "Evaluation evidence is incomplete.",
+    "Complete mock load-test matrix is missing.",
+    "Complete real load-test matrix is missing or not documented as rate-limited.",
+    "Assessor-accessible live URL was not supplied."
+  ]
+}

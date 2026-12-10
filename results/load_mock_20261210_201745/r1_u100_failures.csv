@@ -1,0 +1,2 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+POST,/query,CatchResponseError('HTTP 504'),10,2026-12-10T15:21:03Z,2026-12-10T15:21:03Z

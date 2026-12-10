@@ -1,0 +1,99 @@
+﻿{
+    "status":  "success",
+    "data":  {
+                 "groups":  [
+                                {
+                                    "name":  "ragops",
+                                    "file":  "/etc/prometheus/alerts.yml",
+                                    "rules":  [
+                                                  {
+                                                      "state":  "firing",
+                                                      "name":  "HighRagLatency",
+                                                      "query":  "histogram_quantile(0.95, sum by (le) (rate(gateway_duration_seconds_bucket[5m]))) \u003e 10",
+                                                      "duration":  60,
+                                                      "keepFiringFor":  0,
+                                                      "labels":  {
+                                                                     "severity":  "warning"
+                                                                 },
+                                                      "annotations":  {
+                                                                          "summary":  "HighRagLatency"
+                                                                      },
+                                                      "alerts":  [
+                                                                     {
+                                                                         "labels":  {
+                                                                                        "alertname":  "HighRagLatency",
+                                                                                        "severity":  "warning"
+                                                                                    },
+                                                                         "annotations":  {
+                                                                                             "summary":  "HighRagLatency"
+                                                                                         },
+                                                                         "state":  "firing",
+                                                                         "activeAt":  "2026-12-10T12:14:27.969113042Z",
+                                                                         "value":  "1.9e+01"
+                                                                     }
+                                                                 ],
+                                                      "health":  "ok",
+                                                      "evaluationTime":  0.006731799,
+                                                      "lastEvaluation":  "2026-12-10T12:16:03.57060957Z",
+                                                      "type":  "alerting"
+                                                  },
+                                                  {
+                                                      "state":  "firing",
+                                                      "name":  "HighRagErrorRate",
+                                                      "query":  "sum(rate(gateway_requests_total{status=\"error\"}[5m])) / clamp_min(sum(rate(gateway_requests_total[5m])), 0.000001) \u003e 0.05",
+                                                      "duration":  60,
+                                                      "keepFiringFor":  0,
+                                                      "labels":  {
+                                                                     "severity":  "warning"
+                                                                 },
+                                                      "annotations":  {
+                                                                          "summary":  "HighRagErrorRate"
+                                                                      },
+                                                      "alerts":  [
+                                                                     {
+                                                                         "labels":  {
+                                                                                        "alertname":  "HighRagErrorRate",
+                                                                                        "severity":  "warning"
+                                                                                    },
+                                                                         "annotations":  {
+                                                                                             "summary":  "HighRagErrorRate"
+                                                                                         },
+                                                                         "state":  "firing",
+                                                                         "activeAt":  "2026-12-10T12:14:12.969113042Z",
+                                                                         "value":  "2.5e-01"
+                                                                     }
+                                                                 ],
+                                                      "health":  "ok",
+                                                      "evaluationTime":  0.021933399,
+                                                      "lastEvaluation":  "2026-12-10T12:16:03.577371669Z",
+                                                      "type":  "alerting"
+                                                  },
+                                                  {
+                                                      "state":  "inactive",
+                                                      "name":  "RagServiceUnavailable",
+                                                      "query":  "(up{job=~\"gateway|embedding|retrieval|generation|qdrant-node-.*\"} == 0) or absent(up{job=\"gateway\"}) or absent(up{job=\"embedding\"}) or absent(up{job=\"retrieval\"}) or absent(up{job=\"generation\"}) or absent(up{job=\"qdrant-node-1\"}) or absent(up{job=\"qdrant-node-2\"}) or absent(up{job=\"qdrant-node-3\"})",
+                                                      "duration":  60,
+                                                      "keepFiringFor":  0,
+                                                      "labels":  {
+                                                                     "severity":  "warning"
+                                                                 },
+                                                      "annotations":  {
+                                                                          "summary":  "RagServiceUnavailable"
+                                                                      },
+                                                      "alerts":  [
+
+                                                                 ],
+                                                      "health":  "ok",
+                                                      "evaluationTime":  0.021997899,
+                                                      "lastEvaluation":  "2026-12-10T12:16:03.599336468Z",
+                                                      "type":  "alerting"
+                                                  }
+                                              ],
+                                    "interval":  15,
+                                    "limit":  0,
+                                    "evaluationTime":  0.050905397,
+                                    "lastEvaluation":  "2026-12-10T12:16:03.57043857Z"
+                                }
+                            ]
+             }
+}

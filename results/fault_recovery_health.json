@@ -1,0 +1,9 @@
+﻿{
+    "status":  "healthy",
+    "service":  "gateway",
+    "dependencies":  {
+                         "retrieval":  "healthy",
+                         "generation":  "healthy"
+                     },
+    "instance_id":  "7d39890b7e85"
+}

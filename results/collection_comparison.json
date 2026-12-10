@@ -1,0 +1,37 @@
+﻿[
+  {
+    "collection": "insurance_1024_10",
+    "points": 65,
+    "shards": 3,
+    "replication": 2,
+    "status": "green"
+  },
+  {
+    "collection": "insurance_256_10",
+    "points": 161,
+    "shards": 3,
+    "replication": 2,
+    "status": "green"
+  },
+  {
+    "collection": "insurance_512_0",
+    "points": 97,
+    "shards": 3,
+    "replication": 2,
+    "status": "green"
+  },
+  {
+    "collection": "insurance_512_10",
+    "points": 98,
+    "shards": 3,
+    "replication": 2,
+    "status": "green"
+  },
+  {
+    "collection": "insurance_512_20",
+    "points": 100,
+    "shards": 3,
+    "replication": 2,
+    "status": "green"
+  }
+]

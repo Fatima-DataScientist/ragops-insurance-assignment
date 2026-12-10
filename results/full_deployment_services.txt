@@ -1,0 +1,16 @@
+﻿NAME                                IMAGE                              COMMAND                  SERVICE         CREATED          STATUS                    PORTS
+ragops-assignment-alloy-1           grafana/alloy:v1.10.0              "/bin/alloy run --stΓÇª"   alloy           31 minutes ago   Up 31 minutes             
+ragops-assignment-cadvisor-1        gcr.io/cadvisor/cadvisor:v0.52.1   "/usr/bin/cadvisor -ΓÇª"   cadvisor        31 minutes ago   Up 31 minutes (healthy)   8080/tcp
+ragops-assignment-embedding-1       ragops-embedding:1.0               "python -m uvicorn sΓÇª"   embedding       31 minutes ago   Up 31 minutes (healthy)   8001/tcp
+ragops-assignment-gateway-1         ragops-gateway:1.0                 "python -m uvicorn sΓÇª"   gateway         31 minutes ago   Up 30 minutes (healthy)   8000/tcp
+ragops-assignment-generation-1      ragops-generation:1.0              "python -m uvicorn sΓÇª"   generation      31 minutes ago   Up 31 minutes (healthy)   8003/tcp
+ragops-assignment-grafana-1         grafana/grafana:12.1.1             "/run.sh"                grafana         31 minutes ago   Up 31 minutes             127.0.0.1:3000->3000/tcp
+ragops-assignment-haproxy-1         haproxy:3.2-alpine                 "docker-entrypoint.sΓÇª"   haproxy         31 minutes ago   Up 31 minutes             127.0.0.1:8000->8000/tcp, 127.0.0.1:8404->8404/tcp, 127.0.0.1:6339->6333/tcp
+ragops-assignment-loki-1            grafana/loki:3.5.5                 "/usr/bin/loki -confΓÇª"   loki            31 minutes ago   Up 31 minutes             3100/tcp
+ragops-assignment-prometheus-1      prom/prometheus:v3.5.0             "/bin/prometheus --cΓÇª"   prometheus      31 minutes ago   Up 31 minutes             127.0.0.1:9090->9090/tcp
+ragops-assignment-pushgateway-1     prom/pushgateway:v1.11.1           "/bin/pushgateway"       pushgateway     31 minutes ago   Up 31 minutes             9091/tcp
+ragops-assignment-qdrant-1          qdrant/qdrant:v1.20.3              "./entrypoint.sh"        qdrant          31 minutes ago   Up 31 minutes             127.0.0.1:6333->6333/tcp
+ragops-assignment-qdrant-node-1-1   qdrant/qdrant:v1.20.3              "./entrypoint.sh --uΓÇª"   qdrant-node-1   31 minutes ago   Up 31 minutes             127.0.0.1:6336->6333/tcp
+ragops-assignment-qdrant-node-2-1   qdrant/qdrant:v1.20.3              "./entrypoint.sh --bΓÇª"   qdrant-node-2   31 minutes ago   Up 31 minutes             127.0.0.1:6337->6333/tcp
+ragops-assignment-qdrant-node-3-1   qdrant/qdrant:v1.20.3              "./entrypoint.sh --bΓÇª"   qdrant-node-3   31 minutes ago   Up 31 minutes             127.0.0.1:6338->6333/tcp
+ragops-assignment-retrieval-1       ragops-retrieval:1.0               "python -m uvicorn sΓÇª"   retrieval       31 minutes ago   Up 30 minutes (healthy)   8002/tcp

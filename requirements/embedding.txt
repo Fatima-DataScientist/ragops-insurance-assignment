@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+fastembed
+numpy
+prometheus-client
+python-dotenv

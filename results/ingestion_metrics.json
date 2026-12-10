@@ -1,0 +1,32 @@
+﻿[
+    {
+        "Metric":  "rag_ingestion_indexed",
+        "Value":  "0",
+        "Collection":  "insurance_512_10"
+    },
+    {
+        "Metric":  "rag_ingestion_skipped",
+        "Value":  "98",
+        "Collection":  "insurance_512_10"
+    },
+    {
+        "Metric":  "rag_ingestion_failed",
+        "Value":  "0",
+        "Collection":  "insurance_512_10"
+    },
+    {
+        "Metric":  "rag_ingestion_duration_seconds",
+        "Value":  "0.627495770000678",
+        "Collection":  "insurance_512_10"
+    },
+    {
+        "Metric":  "rag_ingestion_throughput",
+        "Value":  "0",
+        "Collection":  "insurance_512_10"
+    },
+    {
+        "Metric":  "rag_ingestion_stored_vectors",
+        "Value":  "98",
+        "Collection":  "insurance_512_10"
+    }
+]

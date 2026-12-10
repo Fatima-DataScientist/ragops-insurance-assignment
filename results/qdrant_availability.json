@@ -1,0 +1,242 @@
+[
+  {
+    "phase": "baseline",
+    "trial": 0,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 1.124711299984483
+  },
+  {
+    "phase": "baseline",
+    "trial": 1,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 1.1534430999890901
+  },
+  {
+    "phase": "baseline",
+    "trial": 2,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 5.4460988999926485
+  },
+  {
+    "phase": "baseline",
+    "trial": 3,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 1.350006900000153
+  },
+  {
+    "phase": "baseline",
+    "trial": 4,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 0.9798377999977674
+  },
+  {
+    "phase": "baseline",
+    "trial": 5,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 1.0753588999796193
+  },
+  {
+    "phase": "baseline",
+    "trial": 6,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 1.0386383999721147
+  },
+  {
+    "phase": "baseline",
+    "trial": 7,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 1.9587021000043023
+  },
+  {
+    "phase": "baseline",
+    "trial": 8,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 1.2251458000100683
+  },
+  {
+    "phase": "baseline",
+    "trial": 9,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 1.1380822000210173
+  },
+  {
+    "phase": "node_failure",
+    "trial": 0,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 1.9727557000005618
+  },
+  {
+    "phase": "node_failure",
+    "trial": 1,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 1.0928810000186786
+  },
+  {
+    "phase": "node_failure",
+    "trial": 2,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 0.9342565999832004
+  },
+  {
+    "phase": "node_failure",
+    "trial": 3,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 0.8510535999957938
+  },
+  {
+    "phase": "node_failure",
+    "trial": 4,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 0.8837076000054367
+  },
+  {
+    "phase": "node_failure",
+    "trial": 5,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 0.9176058999728411
+  },
+  {
+    "phase": "node_failure",
+    "trial": 6,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 1.2799257999868132
+  },
+  {
+    "phase": "node_failure",
+    "trial": 7,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 0.9390753999759909
+  },
+  {
+    "phase": "node_failure",
+    "trial": 8,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 0.8343745000020135
+  },
+  {
+    "phase": "node_failure",
+    "trial": 9,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 1.8571149000199512
+  },
+  {
+    "phase": "recovery",
+    "trial": 0,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 1.0204819999926258
+  },
+  {
+    "phase": "recovery",
+    "trial": 1,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 1.192012599989539
+  },
+  {
+    "phase": "recovery",
+    "trial": 2,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 0.9560290000226814
+  },
+  {
+    "phase": "recovery",
+    "trial": 3,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 0.9635112000105437
+  },
+  {
+    "phase": "recovery",
+    "trial": 4,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 1.0088729000126477
+  },
+  {
+    "phase": "recovery",
+    "trial": 5,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 0.8236727999756113
+  },
+  {
+    "phase": "recovery",
+    "trial": 6,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 0.8239216000074521
+  },
+  {
+    "phase": "recovery",
+    "trial": 7,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 2.6583744999952614
+  },
+  {
+    "phase": "recovery",
+    "trial": 8,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 1.2844433999853209
+  },
+  {
+    "phase": "recovery",
+    "trial": 9,
+    "success": true,
+    "count": 98,
+    "hits": 5,
+    "seconds": 0.9691404000041075
+  }
+]

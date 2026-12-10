@@ -1,0 +1,2 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+POST,/query,CatchResponseError('HTTP 503'),518,2026-12-10T14:17:05Z,2026-12-10T14:18:03Z

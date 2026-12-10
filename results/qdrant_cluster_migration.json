@@ -1,0 +1,16 @@
+{
+    "timestamp": "2026-12-10T09:22:03.802352+00:00",
+    "source_url": "http://127.0.0.1:6333",
+    "target_url": "http://127.0.0.1:6336",
+    "collection": "insurance_512_10",
+    "source_count": 98,
+    "migrated_count": 98,
+    "target_count": 98,
+    "point_ids_match": true,
+    "shard_number": 3,
+    "replication_factor": 2,
+    "write_consistency_factor": 1,
+    "vector_dimensions": 768,
+    "processing_time_seconds": 5.2612,
+    "migration_passed": true
+}

@@ -1,0 +1,109 @@
+services:
+
+  # Qdrant cluster node 1
+  qdrant-node-1:
+    image: qdrant/qdrant:latest
+    restart: unless-stopped
+
+    environment:
+      QDRANT__CLUSTER__ENABLED: "true"
+      QDRANT__CLUSTER__P2P__PORT: "6335"
+
+    command:
+      - "./entrypoint.sh"
+      - "--uri"
+      - "http://qdrant-node-1:6335"
+
+    ports:
+      - "127.0.0.1:6336:6333"
+
+    expose:
+      - "6333"
+      - "6334"
+      - "6335"
+
+    volumes:
+      - qdrant_node_1_storage:/qdrant/storage
+
+    networks:
+      - ragops-network
+
+  # Qdrant cluster node 2
+  qdrant-node-2:
+    image: qdrant/qdrant:latest
+    restart: unless-stopped
+
+    environment:
+      QDRANT__CLUSTER__ENABLED: "true"
+      QDRANT__CLUSTER__P2P__PORT: "6335"
+
+    command:
+      - "./entrypoint.sh"
+      - "--bootstrap"
+      - "http://qdrant-node-1:6335"
+      - "--uri"
+      - "http://qdrant-node-2:6335"
+
+    ports:
+      - "127.0.0.1:6337:6333"
+
+    expose:
+      - "6333"
+      - "6334"
+      - "6335"
+
+    volumes:
+      - qdrant_node_2_storage:/qdrant/storage
+
+    depends_on:
+      qdrant-node-1:
+        condition: service_started
+
+    networks:
+      - ragops-network
+
+  # Qdrant cluster node 3
+  qdrant-node-3:
+    image: qdrant/qdrant:latest
+    restart: unless-stopped
+
+    environment:
+      QDRANT__CLUSTER__ENABLED: "true"
+      QDRANT__CLUSTER__P2P__PORT: "6335"
+
+    command:
+      - "./entrypoint.sh"
+      - "--bootstrap"
+      - "http://qdrant-node-1:6335"
+      - "--uri"
+      - "http://qdrant-node-3:6335"
+
+    ports:
+      - "127.0.0.1:6338:6333"
+
+    expose:
+      - "6333"
+      - "6334"
+      - "6335"
+
+    volumes:
+      - qdrant_node_3_storage:/qdrant/storage
+
+    depends_on:
+      qdrant-node-1:
+        condition: service_started
+
+    networks:
+      - ragops-network
+
+# Independent persistent storage for every node
+volumes:
+
+  qdrant_node_1_storage:
+    driver: local
+
+  qdrant_node_2_storage:
+    driver: local
+
+  qdrant_node_3_storage:
+    driver: local

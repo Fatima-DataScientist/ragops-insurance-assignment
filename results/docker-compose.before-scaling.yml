@@ -1,0 +1,153 @@
+services:
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:6333:6333"
+    volumes:
+      - qdrant_storage:/qdrant/storage
+    networks:
+      - ragops-network
+
+  embedding:
+    image: ragops-embedding:1.0
+    build:
+      context: .
+      dockerfile: services/embedding/Dockerfile
+    restart: unless-stopped
+    environment:
+      FASTEMBED_CACHE_PATH: /app/model_cache
+      MODEL_THREADS: "2"
+    volumes:
+      - embedding_cache:/app/model_cache
+    expose:
+      - "8001"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://localhost:8001/health', timeout=5)"
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 180s
+    networks:
+      - ragops-network
+
+  retrieval:
+    image: ragops-retrieval:1.0
+    build:
+      context: .
+      dockerfile: services/retrieval/Dockerfile
+    restart: unless-stopped
+    environment:
+      QDRANT_URL: http://qdrant:6333
+      EMBEDDING_URL: http://embedding:8001
+    expose:
+      - "8002"
+    depends_on:
+      qdrant:
+        condition: service_started
+      embedding:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://localhost:8002/health', timeout=5)"
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    networks:
+      - ragops-network
+
+  generation:
+    image: ragops-generation:1.0
+    build:
+      context: .
+      dockerfile: services/generation/Dockerfile
+    restart: unless-stopped
+    environment:
+      GROQ_API_KEY: ${GROQ_API_KEY:?GROQ_API_KEY is required}
+      GROQ_MODEL: ${GROQ_MODEL:-openai/gpt-oss-20b}
+      GROQ_INPUT_COST_PER_MILLION: ${GROQ_INPUT_COST_PER_MILLION:-0.17}
+      GROQ_OUTPUT_COST_PER_MILLION: ${GROQ_OUTPUT_COST_PER_MILLION:-0.36}
+    expose:
+      - "8003"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://localhost:8003/health', timeout=5)"
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    networks:
+      - ragops-network
+
+  gateway:
+    image: ragops-gateway:1.0
+    build:
+      context: .
+      dockerfile: services/gateway/Dockerfile
+    restart: unless-stopped
+    environment:
+      RETRIEVAL_URL: http://retrieval:8002
+      GENERATION_URL: http://generation:8003
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      retrieval:
+        condition: service_healthy
+      generation:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=5)"
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    networks:
+      - ragops-network
+
+  ingestion:
+    image: ragops-ingestion:1.0
+    build:
+      context: .
+      dockerfile: services/ingestion/Dockerfile
+    profiles:
+      - ingestion
+    environment:
+      QDRANT_URL: http://qdrant:6333
+      EMBEDDING_URL: http://embedding:8001
+      TESSERACT_CMD: /usr/bin/tesseract
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      qdrant:
+        condition: service_started
+      embedding:
+        condition: service_healthy
+    networks:
+      - ragops-network
+
+networks:
+  ragops-network:
+    driver: bridge
+
+volumes:
+  qdrant_storage:
+    external: true
+    name: qdrant_storage
+
+  embedding_cache:

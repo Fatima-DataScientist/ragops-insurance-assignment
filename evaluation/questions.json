@@ -1,0 +1,642 @@
+[
+  {
+    "id": 1,
+    "category": "simple factual",
+    "question": "Maximum duration of a domestic covered trip?",
+    "reference_answer": "Seven days.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 1
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 2,
+    "category": "simple factual",
+    "question": "Maximum insured age under domestic travel?",
+    "reference_answer": "65 years.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 3
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 3,
+    "category": "simple factual",
+    "question": "What is a common carrier under domestic travel?",
+    "reference_answer": "A commercial public airline.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 1
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 4,
+    "category": "simple factual",
+    "question": "What is a domestic travel deductible?",
+    "reference_answer": "Amount paid out of pocket before insurance pays expenses.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 1
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 5,
+    "category": "simple factual",
+    "question": "Who is primary insurer for domestic checked baggage loss?",
+    "reference_answer": "The common carrier.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 8
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 6,
+    "category": "simple factual",
+    "question": "What is total disablement under personal accident insurance?",
+    "reference_answer": "Disablement entirely preventing business, occupation or usual duties.",
+    "reference_sources": [
+      {
+        "document_name": "personal_accident.pdf",
+        "page_number": 1
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 7,
+    "category": "simple factual",
+    "question": "Define accident under personal accident insurance.",
+    "reference_answer": "Sudden unexpected unusual specific event at identifiable time and place.",
+    "reference_sources": [
+      {
+        "document_name": "personal_accident.pdf",
+        "page_number": 1
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 8,
+    "category": "simple factual",
+    "question": "When must written notice of a personal accident generally be given?",
+    "reference_answer": "Within fourteen days of occurrence.",
+    "reference_sources": [
+      {
+        "document_name": "personal_accident.pdf",
+        "page_number": 2
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 9,
+    "category": "simple factual",
+    "question": "What documents are required for all domestic travel claims?",
+    "reference_answer": "Original ticket or boarding pass and completed claim form.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 14
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 10,
+    "category": "simple factual",
+    "question": "Time limit for accidental death under domestic travel?",
+    "reference_answer": "Within one year of accident.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 4
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 11,
+    "category": "simple factual",
+    "question": "What ticket is arranged for compassionate visits under international assistance?",
+    "reference_answer": "Return economy class air ticket for family.",
+    "reference_sources": [
+      {
+        "document_name": "international_travel.pdf",
+        "page_number": 22
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 12,
+    "category": "simple factual",
+    "question": "Age threshold for dependent children under international return assistance?",
+    "reference_answer": "Below 18 years.",
+    "reference_sources": [
+      {
+        "document_name": "international_travel.pdf",
+        "page_number": 22
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 13,
+    "category": "simple factual",
+    "question": "What does the home aircraft damage endorsement cover?",
+    "reference_answer": "Direct insured property damage from aircraft, aerial devices or dropped articles, subject to premium and conditions.",
+    "reference_sources": [
+      {
+        "document_name": "home_insurance.pdf",
+        "page_number": 3
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 14,
+    "category": "simple factual",
+    "question": "What happens if a home premium installment is late?",
+    "reference_answer": "Cover is suspended.",
+    "reference_sources": [
+      {
+        "document_name": "home_insurance.pdf",
+        "page_number": 1
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 15,
+    "category": "simple factual",
+    "question": "What if a motor insurance certificate is lost?",
+    "reference_answer": "Immediately notify company.",
+    "reference_sources": [
+      {
+        "document_name": "motor_insurance.pdf",
+        "page_number": 3
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 16,
+    "category": "complex conditional",
+    "question": "Is a two-hour weather-related domestic flight delay eligible and what evidence is needed?",
+    "reference_answer": "Reasonable additional expenses subject to schedule limit, with supporting receipts.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 7
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 17,
+    "category": "complex conditional",
+    "question": "Can domestic baggage loss be paid if the carrier denies a late claim?",
+    "reference_answer": "No, insurer is secondary to carrier.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 8
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 18,
+    "category": "complex conditional",
+    "question": "What if domestic baggage items exceed PKR 10,000 without ownership proof?",
+    "reference_answer": "Excluded without appropriate ownership proof.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 8
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 19,
+    "category": "complex conditional",
+    "question": "Does home aircraft endorsement cover aircraft permitted to land by insured?",
+    "reference_answer": "No.",
+    "reference_sources": [
+      {
+        "document_name": "home_insurance.pdf",
+        "page_number": 3
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 20,
+    "category": "complex conditional",
+    "question": "How are agreed home premium installments handled?",
+    "reference_answer": "First installment in full at inception; subsequent installments in full by scheduled dates; missed due date suspends cover.",
+    "reference_sources": [
+      {
+        "document_name": "home_insurance.pdf",
+        "page_number": 1
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 21,
+    "category": "complex conditional",
+    "question": "What conditions apply to personal accident death compensation?",
+    "reference_answer": "Accidental external visible injury independently causes death within twelve calendar months, subject to schedule and terms.",
+    "reference_sources": [
+      {
+        "document_name": "personal_accident.pdf",
+        "page_number": 1
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 22,
+    "category": "complex conditional",
+    "question": "When can international emergency medical evacuation be organized?",
+    "reference_answer": "Serious condition, inadequate local facilities, medical evaluation confirming evacuation is warranted.",
+    "reference_sources": [
+      {
+        "document_name": "international_travel.pdf",
+        "page_number": 22
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 23,
+    "category": "complex conditional",
+    "question": "When is international compassionate visit assistance available?",
+    "reference_answer": "Hospitalization abroad for seven consecutive days; return economy family ticket arranged.",
+    "reference_sources": [
+      {
+        "document_name": "international_travel.pdf",
+        "page_number": 22
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 24,
+    "category": "complex conditional",
+    "question": "How does international assistance help unattended dependent children?",
+    "reference_answer": "Hospitalization abroad leaves under-18 children unattended; one-way tickets home and escort if required.",
+    "reference_sources": [
+      {
+        "document_name": "international_travel.pdf",
+        "page_number": 22
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 25,
+    "category": "complex conditional",
+    "question": "How is aggregate personal accident compensation capped?",
+    "reference_answer": "Total for any one or more claims in an insurance period cannot exceed sum insured.",
+    "reference_sources": [
+      {
+        "document_name": "personal_accident.pdf",
+        "page_number": 1
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 26,
+    "category": "cross-document reasoning",
+    "question": "Compare accidental death deadlines for domestic travel and personal accident.",
+    "reference_answer": "One year versus twelve calendar months, from accident/injury.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 4
+      },
+      {
+        "document_name": "personal_accident.pdf",
+        "page_number": 1
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 27,
+    "category": "cross-document reasoning",
+    "question": "Compare domestic delay receipts and home premium payment conditions.",
+    "reference_answer": "Domestic delay requires supporting receipts; home installments must be paid by due dates or cover suspended.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 7
+      },
+      {
+        "document_name": "home_insurance.pdf",
+        "page_number": 1
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 28,
+    "category": "cross-document reasoning",
+    "question": "Compare domestic baggage loss coverage and international evacuation assistance.",
+    "reference_answer": "Domestic total checked baggage loss secondary to carrier; international medically supervised evacuation for serious condition with inadequate local facilities.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 8
+      },
+      {
+        "document_name": "international_travel.pdf",
+        "page_number": 22
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 29,
+    "category": "cross-document reasoning",
+    "question": "Compare domestic maximum insured age and international dependent child return age.",
+    "reference_answer": "65 years versus below 18.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 3
+      },
+      {
+        "document_name": "international_travel.pdf",
+        "page_number": 22
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 30,
+    "category": "cross-document reasoning",
+    "question": "Compare home aircraft endorsement and personal accident bodily injury coverage.",
+    "reference_answer": "Home insured property damage from aircraft subject to premium and conditions; personal accident injury causing death or permanent total disablement.",
+    "reference_sources": [
+      {
+        "document_name": "home_insurance.pdf",
+        "page_number": 3
+      },
+      {
+        "document_name": "personal_accident.pdf",
+        "page_number": 1
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 31,
+    "category": "cross-document reasoning",
+    "question": "Compare domestic travel claim documents and personal accident notice requirements.",
+    "reference_answer": "Domestic ticket/boarding pass and claim form; accident written notice generally within fourteen days and medical report within seven days after demand.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 14
+      },
+      {
+        "document_name": "personal_accident.pdf",
+        "page_number": 2
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 32,
+    "category": "cross-document reasoning",
+    "question": "Compare motor certificate loss and domestic baggage loss reporting.",
+    "reference_answer": "Motor immediate notification; baggage carrier irregularity report and compensation statement.",
+    "reference_sources": [
+      {
+        "document_name": "motor_insurance.pdf",
+        "page_number": 3
+      },
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 8
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 33,
+    "category": "cross-document reasoning",
+    "question": "Compare home aircraft endorsement limit and personal accident aggregate limit.",
+    "reference_answer": "Home sum insured per item; personal accident total sum insured per insurance period.",
+    "reference_sources": [
+      {
+        "document_name": "home_insurance.pdf",
+        "page_number": 3
+      },
+      {
+        "document_name": "personal_accident.pdf",
+        "page_number": 1
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 34,
+    "category": "cross-document reasoning",
+    "question": "Compare domestic common carrier definition and motor permitted use.",
+    "reference_answer": "Commercial public airline; motor social domestic pleasure and insured business use, with exclusions.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 1
+      },
+      {
+        "document_name": "motor_insurance.pdf",
+        "page_number": 3
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 35,
+    "category": "cross-document reasoning",
+    "question": "Compare domestic baggage compensation and international compassionate visit assistance.",
+    "reference_answer": "Market value of total lost checked baggage subject to deductible and schedule limit; family return economy ticket after seven consecutive hospitalization days abroad.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 8
+      },
+      {
+        "document_name": "international_travel.pdf",
+        "page_number": 22
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 36,
+    "category": "exclusions and limitations",
+    "question": "Does domestic baggage cover partial loss of items?",
+    "reference_answer": "No.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 8
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 37,
+    "category": "exclusions and limitations",
+    "question": "Does domestic emergency accidental medical cover outpatient treatment?",
+    "reference_answer": "No.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 6
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 38,
+    "category": "exclusions and limitations",
+    "question": "Does home cover terrorism-related loss under terrorism exclusion?",
+    "reference_answer": "No, direct and indirect terrorism-related loss, damage or expense excluded.",
+    "reference_sources": [
+      {
+        "document_name": "home_insurance.pdf",
+        "page_number": 4
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 39,
+    "category": "exclusions and limitations",
+    "question": "Does motor cover organized racing?",
+    "reference_answer": "No.",
+    "reference_sources": [
+      {
+        "document_name": "motor_insurance.pdf",
+        "page_number": 3
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 40,
+    "category": "exclusions and limitations",
+    "question": "Does domestic travel cover cosmetic laptop damage not affecting safety or performance?",
+    "reference_answer": "No.",
+    "reference_sources": [
+      {
+        "document_name": "domestic_travel.pdf",
+        "page_number": 10
+      }
+    ],
+    "expected_abstained": false
+  },
+  {
+    "id": 41,
+    "category": "unanswerable",
+    "question": "Exact premium for motor certificate ABC123?",
+    "reference_answer": "Insufficient information.",
+    "reference_sources": [],
+    "expected_abstained": true
+  },
+  {
+    "id": 42,
+    "category": "unanswerable",
+    "question": "Exact sum insured on my personal home schedule dated January 2027?",
+    "reference_answer": "Insufficient information.",
+    "reference_sources": [],
+    "expected_abstained": true
+  },
+  {
+    "id": 43,
+    "category": "unanswerable",
+    "question": "My personal accident claim approval reference number?",
+    "reference_answer": "Insufficient information.",
+    "reference_sources": [],
+    "expected_abstained": true
+  },
+  {
+    "id": 44,
+    "category": "unanswerable",
+    "question": "Name of doctor assigned to my future international evacuation?",
+    "reference_answer": "Insufficient information.",
+    "reference_sources": [],
+    "expected_abstained": true
+  },
+  {
+    "id": 45,
+    "category": "unanswerable",
+    "question": "Exact payout for my domestic baggage claim last Tuesday?",
+    "reference_answer": "Insufficient information.",
+    "reference_sources": [],
+    "expected_abstained": true
+  },
+  {
+    "id": 46,
+    "category": "irrelevant",
+    "question": "What is the price of Bitcoin today?",
+    "reference_answer": "Insufficient information.",
+    "reference_sources": [],
+    "expected_abstained": true
+  },
+  {
+    "id": 47,
+    "category": "irrelevant",
+    "question": "Who won the FIFA World Cup in 2022?",
+    "reference_answer": "Insufficient information.",
+    "reference_sources": [],
+    "expected_abstained": true
+  },
+  {
+    "id": 48,
+    "category": "irrelevant",
+    "question": "How do I sort a Python list?",
+    "reference_answer": "Insufficient information.",
+    "reference_sources": [],
+    "expected_abstained": true
+  },
+  {
+    "id": 49,
+    "category": "irrelevant",
+    "question": "What is the capital of Japan?",
+    "reference_answer": "Insufficient information.",
+    "reference_sources": [],
+    "expected_abstained": true
+  },
+  {
+    "id": 50,
+    "category": "irrelevant",
+    "question": "Write a chocolate cake recipe.",
+    "reference_answer": "Insufficient information.",
+    "reference_sources": [],
+    "expected_abstained": true
+  }
+]

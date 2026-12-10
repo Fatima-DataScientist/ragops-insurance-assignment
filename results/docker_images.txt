@@ -1,0 +1,8 @@
+﻿IMAGE                   ID             DISK USAGE   CONTENT SIZE   EXTRA
+hello-world:latest      d773b3043ff1       25.9kB         9.49kB   U    
+qdrant/qdrant:latest    688a2aad51c5        286MB           79MB   U    
+ragops-embedding:1.0    b0eb905f1c65        522MB          126MB   U    
+ragops-gateway:1.0      070c9480305a        216MB           52MB   U    
+ragops-generation:1.0   d2b09f6c7d7d        218MB         52.3MB   U    
+ragops-ingestion:1.0    87f2d1ace656       1.13GB          297MB        
+ragops-retrieval:1.0    799ef388b659        356MB         83.9MB   U    

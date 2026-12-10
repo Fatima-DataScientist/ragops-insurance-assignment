@@ -1,0 +1,11 @@
+﻿NAME                             IMAGE                   COMMAND                  SERVICE      CREATED          STATUS                    PORTS
+ragops-assignment-embedding-1    ragops-embedding:1.0    "python -m uvicorn sΓÇª"   embedding    10 hours ago     Up 10 hours (healthy)     8001/tcp
+ragops-assignment-embedding-2    ragops-embedding:1.0    "python -m uvicorn sΓÇª"   embedding    7 minutes ago    Up 7 minutes (healthy)    8001/tcp
+ragops-assignment-gateway-1      ragops-gateway:1.0      "python -m uvicorn sΓÇª"   gateway      10 hours ago     Up 10 hours (healthy)     8000/tcp
+ragops-assignment-gateway-2      ragops-gateway:1.0      "python -m uvicorn sΓÇª"   gateway      10 hours ago     Up 10 hours (healthy)     8000/tcp
+ragops-assignment-generation-1   ragops-generation:1.0   "python -m uvicorn sΓÇª"   generation   16 minutes ago   Up 16 minutes (healthy)   8003/tcp
+ragops-assignment-generation-2   ragops-generation:1.0   "python -m uvicorn sΓÇª"   generation   16 minutes ago   Up 16 minutes (healthy)   8003/tcp
+ragops-assignment-haproxy-1      haproxy:3.2-alpine      "docker-entrypoint.sΓÇª"   haproxy      10 hours ago     Up 10 hours               127.0.0.1:8000->8000/tcp, 127.0.0.1:8404->8404/tcp
+ragops-assignment-qdrant-1       qdrant/qdrant:latest    "./entrypoint.sh"        qdrant       10 hours ago     Up 10 hours               127.0.0.1:6333->6333/tcp
+ragops-assignment-retrieval-1    ragops-retrieval:1.0    "python -m uvicorn sΓÇª"   retrieval    10 hours ago     Up 10 hours (healthy)     8002/tcp
+ragops-assignment-retrieval-2    ragops-retrieval:1.0    "python -m uvicorn sΓÇª"   retrieval    10 hours ago     Up 10 hours (healthy)     8002/tcp
